@@ -4,6 +4,20 @@
     ],
     "models": [
         {
+            "brand": "蚂蚁",
+            "model": "Ling-3.2-air",
+            "time": "2026/11/24",
+            "input": ["text", "image", "video"],
+            "output": ["text"],
+            "context": 262000,
+            "params": 1240,
+            "active": 55,
+            "inputPrice": "$0.06",
+            "inputCachedPrice": "$0.012",
+            "outputPrice": "$0.18",
+            "url": "https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g"
+        },
+        {
             "brand": "Google",
             "model": "Gemini 4 Neon",
             "time": "2026/11/18",
@@ -2098,6 +2112,7 @@
         {
             "name": "SWE-Bench Pro",
             "scores": {
+                "Ling-3.2-air": 0.5828,
                 "Nemotron 3.5 Super": 0.518,
                 "Qwen 3.8 Omni Flash": 0.633,
                 "Hy 4 Preview": 0.657,
@@ -2364,6 +2379,7 @@
         {
             "name": "DeepSWE",
             "scores": {
+                "Ling-3.2-air": 0.4248,
                 "Laguna S 2.1": 0.404,
                 "Kimi K3(from Laguna S 2.1)": 0.69,
                 "Hy 3": 0.28,
@@ -2476,6 +2492,7 @@
             "name": "Program Bench",
             "info": "almost resolved",
             "scores": {
+                "Ling-3.2-air": 0.115,
                 "Qwen 4 Max": 0.315,
                 "ERNIE 5.5 Flash Preview": 0.295,
                 "Hy 4": 0.3,
@@ -2530,6 +2547,7 @@
         {
             "name": "Terminal-Bench 4",
             "scores": {
+                "Ling-3.2-air": 0.27,
                 "Qwen 4 Max": 0.485,
                 "ERNIE 5.5 Flash Preview": 0.465,
                 "Hy 4": 0.444,
@@ -2706,6 +2724,7 @@
         {
             "name": "BrowseComp",
             "scores": {
+                "Ling-3.2-air": 0.8547,
                 "ERNIE 5.5 Flash Preview": 0.874,
                 "LongCat 2.5": 0.919,
                 "Nemotron 3.5 Bolt": 0.668,
@@ -2756,6 +2775,7 @@
         {
             "name": "GDPval-AA 2.1",
             "scores": {
+                "Ling-3.2-air": 1538,
                 "Kimi K3.1 Pro": 1846,
                 "DeepSeek V4.1 Flash 1017(from Kimi K3.1 Pro)": 1746,
                 "Ling-3.1-flash": 1673,
@@ -3030,6 +3050,7 @@
             "name": "CharXiv",
             "info": "RQ score w/ python",
             "scores": {
+                "Ling-3.2-air": 0.845,
                 "LongCat 2.5": 0.902,
                 "Nemotron 3.5 Super": 0.808,
                 "Kimi K3.1 Pro": 0.934,
@@ -3114,6 +3135,7 @@
             "name": "MCPAtlas",
             "group": "agentic",
             "scores": {
+                "Ling-3.2-air": 0.7993,
                 "ERNIE 5.5 Flash Preview": 0.846,
                 "LongCat 2.5": 0.831,
                 "Nemotron 3.5 Bolt": 0.522,
@@ -3157,6 +3179,7 @@
             "name": "Tau 3 Banking",
             "group": "agentic",
             "scores": {
+                "Ling-3.2-air": 0.5051,
                  "Nemotron 3.5 Bolt": 0.17,
                 "Ling-3.1-flash": 0.478,
                 "Kimi K3(from Ling-3.1-flash)": 0.46,
@@ -3259,6 +3282,7 @@
             "name": "MMMU Pro",
             "info": "not with python",
             "scores": {
+                "Ling-3.2-air": 0.79,
                 "Hy 4": 0.786,
                 "GPT-6.1 Terra": 0.855,
                 "GPT-6.1 Sol(from GPT-6.1 Terra)": 0.863,
@@ -3471,6 +3495,7 @@
             "name": "BabyVision",
             "info": "with tool",
             "scores": {
+                "Ling-3.2-air": 0.6649,
                 "Kimi K3.1 Pro": 0.957,
                 "Claude Opus 5.5(from Kimi K3.1 Pro)": 0.977,
                 "Claude Fable 5.1(from Kimi K3.1 Pro)": 0.951,
@@ -3499,6 +3524,7 @@
         {
             "name": "NL2Repo",
             "scores": {
+                "Ling-3.2-air": 0.4566,
                 "ERNIE 5.5 Flash Preview": 0.648,
                 "LongCat 2.5": 0.605,
                 "MiniMax M3.1 Flash": 0.612,
@@ -3528,6 +3554,7 @@
             "name": "gdp.pdf",
             "info": "no tool",
             "scores": {
+                "Ling-3.2-air": 0.16,
                 "Kimi K3.1 Pro": 0.346,
                 "DeepSeek V4.1 Flash 1017(from Kimi K3.1 Pro)": 0.346,
                 "GPT-6.1 Sol": 0.32,
