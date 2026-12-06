@@ -4,6 +4,21 @@
     ],
     "models": [
         {
+            "brand": "MiniMax",
+            "model": "MiniMax M4",
+            "time": "2026/12/04",
+            "input": ["text", "image", "video"],
+            "output": ["text"],
+             "context": 1000000,
+            "generate": 128000,
+            "params": 2740,
+            "active": 66,
+            "inputPrice": "$0.8",
+            "inputCachedPrice": "$0.05",
+            "outputPrice": "$3.1",
+            "url": "https://www.minimax.io/blog/m4"
+        },
+        {
             "brand": "蚂蚁",
             "model": "Ling-3.2-air",
             "time": "2026/11/24",
@@ -2492,6 +2507,7 @@
             "name": "Program Bench",
             "info": "almost resolved",
             "scores": {
+                "MiniMax M4": 0.4,
                 "Ling-3.2-air": 0.115,
                 "Qwen 4 Max": 0.315,
                 "ERNIE 5.5 Flash Preview": 0.295,
@@ -2520,6 +2536,7 @@
         {
             "name": "Terminal-Bench Science 0.1",
             "scores": {
+                "MiniMax M4": 0.429,
                 "Gemini 4 Neon": 0.705,
                 "GPT-6.2 Astra": 0.771,
                 "GPT-6.2 Sol": 0.68,
@@ -3202,6 +3219,7 @@
             "name": "OSWorld 2.1",
             "info":"Patrial score/ batch tool enabled",
             "scores": {
+                "MiniMax M4": 0.8,
                 "Gemini 4 Hydrogen": 0.776,
                 "Claude Fable 5.2": 0.893,
                 "Hy 4": 0.789,
@@ -3548,6 +3566,16 @@
                 "DeepSeek V4 Pro 0813": 0.615,
                 "Qwen 3.8 Max": 0.559,
                 "Qwen 3.7 Max(from Qwen 3.8 Max)": 0.472
+            }
+        },
+        {
+            "name": "NL2Repo Pro Bench",
+            "scores": {
+                "MiniMax M4": 0.443,
+                "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.377,
+                "GLM 5.3(from MiniMax M4)": 0.306,
+                "Kimi K3.1 Pro(from MiniMax M4)": 0.403,
+                "Claude Opus 5.5(from MiniMax M4)": 0.617
             }
         },
         {
