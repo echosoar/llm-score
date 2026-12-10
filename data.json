@@ -19,6 +19,18 @@
             "url": "https://www.minimax.io/blog/m4"
         },
         {
+            "brand": "StepFun",
+            "model": "Step 5",
+            "time": "2026/12/01",
+            "input": ["text", "image", "video"],
+            "output": ["text"],
+            "context": 1000000,
+            "inputPrice": "$1",
+            "inputCachedPrice": "$0.1",
+            "outputPrice": "$2.7",
+            "url": "https://www.stepfun.com/step-5"
+        },
+        {
             "brand": "蚂蚁",
             "model": "Ling-3.2-air",
             "time": "2026/11/24",
@@ -2206,6 +2218,22 @@
             }
         },
         {
+            "name": "SWE-SWEEP",
+            "info": "mini swe harness",
+            "scores": {
+                "MiniMax M4": 0.039,
+                "Kimi K3.1 Pro(from MiniMax M4)": 0.029,
+                "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.016,
+                "GLM 5.3(from MiniMax M4)": 0.01,
+                "Step 5": 0.0388,
+                "Step 5 Preview": 0.0064,
+                "Claude Fable 5.2(from MiniMax M4)": 0.123,
+                "Claude Opus 5.5(from MiniMax M4)": 0.036,
+                "Gemini 4 Neon": 0.128,
+                "GPT-6.2 Sol(from Gemini 4 Neon)": 0.116
+            }
+        },
+        {
             "name": "HealthBench Professional",
             "scores": {
                 "Qwen 4 Max": 0.6,
@@ -2335,6 +2363,7 @@
         {
             "name": "DeepSWE 1.1",
             "scores": {
+                "Step 5": 0.748,
                 "MAI Code 2": 0.732,
                 "MAI Code 2 fLASH": 0.599,
                 "Qwen 4 Max": 0.757,
@@ -2559,6 +2588,19 @@
                 "Claude Fable 5.1": 0.526,
                 "Claude Fable 5(from GPT-6 Astra)": 0.214,
                 "Claude Opus 5(from GPT-6 Astra)": 0.214
+            }
+        },
+        {
+            "name": "Terminal-Bench 4.1",
+            "scores": {
+                "MiniMax M4": 0.566,
+                "Step 5": 0.444,
+                "Step 5 Preview": 0.338,
+                "Kimi K3.1 Pro(from MiniMax M4)": 0.682,
+                "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.323,
+                "GLM 5.3(from MiniMax M4)": 0.409,
+                "Claude Fable 5.2(from MiniMax M4)": 0.616,
+                "Claude Opus 5.5(from MiniMax M4)": 0.591
             }
         },
         {
