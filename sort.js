@@ -25,6 +25,8 @@ data.benchmarks.forEach(benchmark => {
   }
 });
 
+const dominanceByModel = new Map();
+
 data.models.forEach(model => {
     const currentBenchmarksScores = {};
     data.benchmarks.forEach(benchmark => {
@@ -77,22 +79,25 @@ data.models.forEach(model => {
         }
     });
     const rankModels = Object.keys(sameRanksModels);
-    if (model.model === 'MiMo V2.5') {
-        console.log('sameRanksModels', sameRanksModels)
-    }
     model.betterThanCurrentModels = rankModels.filter(m => sameRanksModels[m] < 0);
+    dominanceByModel.set(model.model, sameRanksModels);
 });
 
 
-// sort：拓扑排序，以直接胜负关系建图，从弱到强；无法判定的用被战胜次数兜底
+// sort：拓扑排序，以直接胜负关系建图，从弱到强；成环时保留证据更强的边
 const modelNames = data.models.map(model => model.model);
 const nameToModel = new Map(data.models.map(model => [model.model, model]));
 const outEdges = new Map(modelNames.map(name => [name, new Set()])); // name 战胜的模型
+const edgeStrengths = new Map(modelNames.map(name => [name, new Map()]));
 const beatersCount = new Map(modelNames.map(name => [name, 0])); // 战胜 name 的模型数
 
 data.models.forEach(model => {
     model.betterThanCurrentModels.forEach(beater => {
         outEdges.get(beater).add(model.model);
+        edgeStrengths.get(beater).set(
+            model.model,
+            -dominanceByModel.get(model.model)[beater]
+        );
         beatersCount.set(model.model, beatersCount.get(model.model) + 1);
     });
 });
@@ -102,14 +107,82 @@ const sortedNames = [];
 const remainingOutCount = name =>
     [...outEdges.get(name)].filter(target => !placed.has(target)).length;
 
+const findCyclicComponents = unplaced => {
+    const unplacedSet = new Set(unplaced);
+    const visitedAt = new Map();
+    const lowLinks = new Map();
+    const stack = [];
+    const onStack = new Set();
+    const components = [];
+    let visitIndex = 0;
+
+    const visit = name => {
+        visitedAt.set(name, visitIndex);
+        lowLinks.set(name, visitIndex);
+        visitIndex += 1;
+        stack.push(name);
+        onStack.add(name);
+
+        outEdges.get(name).forEach(target => {
+            if (!unplacedSet.has(target)) return;
+            if (!visitedAt.has(target)) {
+                visit(target);
+                lowLinks.set(name, Math.min(lowLinks.get(name), lowLinks.get(target)));
+            } else if (onStack.has(target)) {
+                lowLinks.set(name, Math.min(lowLinks.get(name), visitedAt.get(target)));
+            }
+        });
+
+        if (lowLinks.get(name) !== visitedAt.get(name)) return;
+        const component = [];
+        let target;
+        do {
+            target = stack.pop();
+            onStack.delete(target);
+            component.push(target);
+        } while (target !== name);
+
+        if (component.length > 1 || outEdges.get(name).has(name)) {
+            components.push(component);
+        }
+    };
+
+    unplaced.forEach(name => {
+        if (!visitedAt.has(name)) visit(name);
+    });
+    return components;
+};
+
+const removeWeakestCycleEdge = unplaced => {
+    let weakestEdge;
+    findCyclicComponents(unplaced).forEach(component => {
+        const members = new Set(component);
+        component.forEach(source => {
+            outEdges.get(source).forEach(target => {
+                if (!members.has(target)) return;
+                const strength = edgeStrengths.get(source).get(target);
+                const candidate = { source, target, strength };
+                if (!weakestEdge || candidate.strength < weakestEdge.strength ||
+                    (candidate.strength === weakestEdge.strength &&
+                        `${candidate.source}\0${candidate.target}` < `${weakestEdge.source}\0${weakestEdge.target}`)) {
+                    weakestEdge = candidate;
+                }
+            });
+        });
+    });
+
+    if (!weakestEdge) {
+        throw new Error('Unable to break model ranking cycle');
+    }
+    outEdges.get(weakestEdge.source).delete(weakestEdge.target);
+};
+
 while (placed.size < modelNames.length) {
     const unplaced = modelNames.filter(name => !placed.has(name));
-    // 出边全部指向已放置节点（只比更弱的模型强）的为候选者，被越多模型战胜则越弱，越先放置
-    let candidates = unplaced.filter(name => remainingOutCount(name) === 0);
+    const candidates = unplaced.filter(name => remainingOutCount(name) === 0);
     if (!candidates.length) {
-        // 胜负关系存在环，用剩余出边最少的节点打破
-        const minOut = Math.min(...unplaced.map(remainingOutCount));
-        candidates = unplaced.filter(name => remainingOutCount(name) === minOut);
+        removeWeakestCycleEdge(unplaced);
+        continue;
     }
     candidates.sort((a, b) =>
         beatersCount.get(b) - beatersCount.get(a) || a.localeCompare(b, 'zh-CN'));

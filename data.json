@@ -2205,6 +2205,7 @@
         {
             "name": "SEC-Bench Pro",
             "scores": {
+                "Step 5": 0.6448,
                 "Gemini 4 Neon": 0.905,
                 "GPT-6.2 Astra": 0.8675,
                 "GPT-6.2 Sol": 0.8834,
@@ -2213,6 +2214,7 @@
                 "MiMo V2.6 Pro": 0.663,
                 "MiMo V2.6 Flash": 0.475,
                 "DeepSeek V4.1 Flash(from MiMo V2.6 Pro)": 0.628,
+                "Claude Opus 5(from Step 5)": 0.645,
                 "GPT-6 Astra": 0.854,
                 "GPT-5.6 Sol": 0.712
             }
@@ -2236,10 +2238,14 @@
         {
             "name": "HealthBench Professional",
             "scores": {
+                "GPT-6.2 Astra": 0.663,
+                "GPT-6.2 Sol": 0.659,
+                "GPT-6.1 Sol": 0.642,
+                "GPT-6.1 Terra": 0.627,
                 "Qwen 4 Max": 0.6,
                 "Muse Wonder": 0.605,
                 "Claude Opus 5.5(from Muse Wonder)": 0.656,
-                "GPT-6 Astra": 0.634,
+                "GPT-6 Astra": 0.647,
                 "GPT-5.6 Sol": 0.605,
                 "Grok 4.7": 0.567,
                 "Grok 4.6(from Grok 4.7)": 0.485,
@@ -2500,6 +2506,24 @@
             }
         },
         {
+            "name": "FrontierCode-AA 2",
+            "scores": {
+                "MiniMax M4": 0.33,
+                "Muse Wonder": 0.28,
+                "GPT-6.1 Terra(from aa)": 0.421,
+                "GPT-6.1 Sol(from aa)": 0.406,
+                "Kimi K3.1 Pro(from MiniMax M4)": 0.255,
+                "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.282,
+                "GLM 5.3(from MiniMax M4)": 0.216,
+                "Claude Fable 5.2(from MiniMax M4)": 0.488,
+                "Claude Opus 5.5(from MiniMax M4)": 0.469,
+                "GPT-6.2 Sol(from MiniMax M4)": 0.444,
+                "Gemini 4 Neon(from MiniMax M4)": 0.444,
+                "Step 5": 0.251,
+                "Step 5 Preview": 0.116
+            }
+        },
+        {
             "name": "FrontierCode 1.1",
             "info": "main(not extend)",
             "scores": {
@@ -2530,6 +2554,19 @@
                 "Gemini 3.8 Flash(from GPT-6 Astra)": 0.563,
                 "Grok 4.6": 0.613,
                 "Grok 4.5(from Grok 4.6)": 0.566
+            }
+        },
+        {
+            "name": "Frontier Finance",
+            "scores": {
+                "Kimi K3.1 Pro": 0.586,
+                "Claude Fable 5.1(from Kimi K3.1 Pro)": 0.608,
+                "GPT-6 Astra(from Kimi K3.1 Pro)": 0.45,
+                "Claude Opus 5.5(from Kimi K3.1 Pro)": 0.567,
+                "GLM 5.3(from Kimi K3.1 Pro)": 0.575,
+                "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.574,
+                "Gemini 4 Neon(from MiniMax M4)": 0.666,
+                "Claude Opus 5.5(from MiniMax M4)": 0.591
             }
         },
         {
@@ -2567,6 +2604,8 @@
             "scores": {
                 "MiniMax M4": 0.429,
                 "Gemini 4 Neon": 0.705,
+                "Step 5": 0.229,
+                "Step 5 Preview": 0.024,
                 "GPT-6.2 Astra": 0.771,
                 "GPT-6.2 Sol": 0.68,
                 "ERNIE 5.5 Flash Preview": 0.21,
@@ -2594,6 +2633,8 @@
             "name": "Terminal-Bench 4.1",
             "scores": {
                 "MiniMax M4": 0.566,
+                "GPT-6.1 Terra(from aa)": 0.566,
+                "GPT-6.1 Sol(from aa)": 0.566,
                 "Step 5": 0.444,
                 "Step 5 Preview": 0.338,
                 "Kimi K3.1 Pro(from MiniMax M4)": 0.682,
@@ -2835,7 +2876,7 @@
             "name": "GDPval-AA 2.1",
             "scores": {
                 "Ling-3.2-air": 1538,
-                "Kimi K3.1 Pro": 1846,
+                "Kimi K3.1 Pro": 1858,
                 "DeepSeek V4.1 Flash 1017(from Kimi K3.1 Pro)": 1746,
                 "Ling-3.1-flash": 1673,
                 "GLM 5.3(from Kimi K3.1 Pro)": 1650,
@@ -2845,7 +2886,7 @@
                 "Claude Sonnet 5(from Claude Sonnet 5.5)": 1449,
                 "GPT-6 Sol(from Claude Sonnet 5.5)": 1487,
                 "GPT-6 Luna(from Claude Haiku 5.5)": 1437,
-                "Claude Opus 5.5": 1846,
+                "Claude Opus 5.5": 1866,
                 "Claude Fable 5.1(from Claude Opus 5.5)": 1735,
                 "Claude Opus 5(from Claude Opus 5.5)": 1708,
                 "MiMo V2.6 Pro": 1673,
@@ -3347,7 +3388,7 @@
                 "GPT-6.1 Terra": 0.855,
                 "GPT-6.1 Sol(from GPT-6.1 Terra)": 0.863,
                 "GPT-6 Astra(from GPT-6.1 Terra)": 0.867,
-                "Kimi K3.1 Pro": 0.90,
+                "Kimi K3.1 Pro": 0.841,
                 "Step 5 Preview": 0.76,
                 "Qwen 3.8 Max 0902": 0.827,
                 "Muse Glimmer": 0.74,
@@ -3457,6 +3498,8 @@
         {
             "name": "ExploitGym",
             "scores": {
+                "Step 5": 0.1991,
+                "GPT-6 Sol(from Step 5)": 0.221,
                 "Gemini 4 Carbon": 0.548,
                  "Kimi K3.1 Pro": 0.207,
                  "Claude Fable 5.1(from Kimi K3.1 Pro)": 0.304,
