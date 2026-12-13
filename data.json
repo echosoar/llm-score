@@ -4,6 +4,19 @@
     ],
     "models": [
         {
+            "brand": "OpenAI",
+            "model": "GPT-6.3 Astra",
+            "time": "2026/12/11",
+            "input": ["text", "image", "video"],
+            "output": ["text"],
+            "context": 1050000,
+            "generate": 128000,
+            "inputPrice": "$8",
+            "inputCachedPrice": "$0.4",
+            "outputPrice": "$40",
+            "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/"
+        },
+        {
             "brand": "MiniMax",
             "model": "MiniMax M4",
             "time": "2026/12/04",
@@ -43,6 +56,19 @@
             "inputCachedPrice": "$0.012",
             "outputPrice": "$0.18",
             "url": "https://mp.weixin.qq.com/s/7-Dnhz1ouC6ans0znH154g"
+        },
+        {
+            "brand": "Z.ai",
+            "model": "GLM 5.4",
+            "time": "2026/11/23",
+            "input": ["text", "image", "video", "file"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 163840,
+            "inputPrice": "￥8",
+            "inputCachedPrice": "￥2",
+            "outputPrice": "￥28",
+            "url": "https://z.ai/blog/glm-5.4"
         },
         {
             "brand": "Google",
@@ -2014,6 +2040,7 @@
         {
             "name": "GPQA Diamond",
             "scores": {
+                "GPT-6.3 Astra": 0.966,
                 "GPT-6.2 Astra": 0.97,
                 "GPT-6.2 Sol": 0.96,
                 "GPT-6.1 Terra": 0.9356,
@@ -2205,6 +2232,7 @@
         {
             "name": "SEC-Bench Pro",
             "scores": {
+                "GPT-6.3 Astra": 0.8989,
                 "Step 5": 0.6448,
                 "Gemini 4 Neon": 0.905,
                 "GPT-6.2 Astra": 0.8675,
@@ -2238,6 +2266,7 @@
         {
             "name": "HealthBench Professional",
             "scores": {
+                "GPT-6.3 Astra": 0.653,
                 "GPT-6.2 Astra": 0.663,
                 "GPT-6.2 Sol": 0.659,
                 "GPT-6.1 Sol": 0.642,
@@ -2508,7 +2537,9 @@
         {
             "name": "FrontierCode-AA 2",
             "scores": {
+                "GPT-6.3 Astra": 0.484,
                 "MiniMax M4": 0.33,
+                "GLM 5.4(from aa)": 0.28,
                 "Muse Wonder": 0.28,
                 "GPT-6.1 Terra(from aa)": 0.421,
                 "GPT-6.1 Sol(from aa)": 0.406,
@@ -2602,7 +2633,10 @@
         {
             "name": "Terminal-Bench Science 0.1",
             "scores": {
+                "GPT-6.3 Astra": 0.789,
                 "MiniMax M4": 0.429,
+                "GLM 5.4(from aa)": 0.25,
+                "MiniMax M3.1 Flash(from aa)": 0.033,
                 "Gemini 4 Neon": 0.705,
                 "Step 5": 0.229,
                 "Step 5 Preview": 0.024,
@@ -2632,7 +2666,10 @@
         {
             "name": "Terminal-Bench 4.1",
             "scores": {
+                "GPT-6.3 Astra": 0.673,
+                "GPT-6.2 Astra(from GPT-6.3 Astra)": 0.624,
                 "MiniMax M4": 0.566,
+                "GLM 5.4(from aa)": 0.46,
                 "GPT-6.1 Terra(from aa)": 0.566,
                 "GPT-6.1 Sol(from aa)": 0.566,
                 "Step 5": 0.444,
@@ -3048,6 +3085,8 @@
         {
             "name": "HLE-Diamond",
             "scores": {
+                "GPT-6.3 Astra(from aa)": 0.75,
+                "GLM 5.4(from aa)": 0.37,
                 "Gemini 4 Neon": 0.713,
                 "GPT-6.2 Astra": 0.72,
                 "GPT-6.2 Sol": 0.64,
@@ -3383,6 +3422,7 @@
             "name": "MMMU Pro",
             "info": "not with python",
             "scores": {
+                "GLM 5.4(from aa)": 0.79,
                 "Ling-3.2-air": 0.79,
                 "Hy 4": 0.786,
                 "GPT-6.1 Terra": 0.855,
@@ -3667,6 +3707,7 @@
             "name": "gdp.pdf",
             "info": "no tool",
             "scores": {
+                "GLM 5.4(from aa)": 0.22,
                 "Ling-3.2-air": 0.16,
                 "Kimi K3.1 Pro": 0.346,
                 "DeepSeek V4.1 Flash 1017(from Kimi K3.1 Pro)": 0.346,
