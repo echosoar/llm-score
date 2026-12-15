@@ -4,6 +4,18 @@
     ],
     "models": [
         {
+            "brand": "DeepSeek",
+            "model": "DeepSeek V4.1 Flash 1214",
+            "time": "2026/12/14",
+            "input": ["text", "image"],
+            "output": ["text"],
+            "context": 1000000,
+            "inputPrice": "￥1",
+            "inputCachedPrice": "￥0.02",
+            "outputPrice": "￥4",
+            "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
             "brand": "OpenAI",
             "model": "GPT-6.3 Astra",
             "time": "2026/12/11",
@@ -2251,9 +2263,10 @@
             "name": "SWE-SWEEP",
             "info": "mini swe harness",
             "scores": {
+                "DeepSeek V4.1 Flash 1214": 0.131,
                 "MiniMax M4": 0.039,
                 "Kimi K3.1 Pro(from MiniMax M4)": 0.029,
-                "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.016,
+                "DeepSeek V4.1 Flash 1017(from DeepSeek V4.1 Flash 1214)": 0.049,
                 "GLM 5.3(from MiniMax M4)": 0.01,
                 "Step 5": 0.0388,
                 "Step 5 Preview": 0.0064,
@@ -2633,6 +2646,7 @@
         {
             "name": "Terminal-Bench Science 0.1",
             "scores": {
+                "DeepSeek V4.1 Flash 1214": 0.465,
                 "GPT-6.3 Astra": 0.789,
                 "MiniMax M4": 0.429,
                 "GLM 5.4(from aa)": 0.25,
@@ -2650,7 +2664,7 @@
                 "Gemini 4 Carbon": 0.648,
                 "GPT-6.1 Terra": 0.583,
                 "Kimi K3.1 Pro": 0.381,
-                "DeepSeek V4.1 Flash 1017(from Kimi K3.1 Pro)": 0.157,
+                "DeepSeek V4.1 Flash 1017(from DeepSeek V4.1 Flash 1214)": 0.113,
                 "GLM 5.3(from Kimi K3.1 Pro)": 0.081,
                 "Gemini 4 Argon": 0.576,
                 "GPT-6.1 Sol": 0.57,
@@ -2666,19 +2680,22 @@
         {
             "name": "Terminal-Bench 4.1",
             "scores": {
+                "DeepSeek V4.1 Flash 1214": 0.611,
+                "DeepSeek V4.1 Flash 1017(from DeepSeek V4.1 Flash 1214)": 0.389,
                 "GPT-6.3 Astra": 0.673,
                 "GPT-6.2 Astra(from GPT-6.3 Astra)": 0.624,
                 "MiniMax M4": 0.566,
                 "GLM 5.4(from aa)": 0.46,
                 "GPT-6.1 Terra(from aa)": 0.566,
                 "GPT-6.1 Sol(from aa)": 0.566,
+                "GPT-6.2 Sol(from DeepSeek V4.1 Flash 1214)": 0.615,
                 "Step 5": 0.444,
                 "Step 5 Preview": 0.338,
                 "Kimi K3.1 Pro(from MiniMax M4)": 0.682,
                 "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.323,
                 "GLM 5.3(from MiniMax M4)": 0.409,
                 "Claude Fable 5.2(from MiniMax M4)": 0.616,
-                "Claude Opus 5.5(from MiniMax M4)": 0.591
+                "Claude Opus 5.5(from DeepSeek V4.1 Flash 1214)": 0.664
             }
         },
         {
@@ -2914,6 +2931,7 @@
             "scores": {
                 "Ling-3.2-air": 1538,
                 "Kimi K3.1 Pro": 1858,
+                "GPT-6.2 Sol(from aa)": 1549,
                 "DeepSeek V4.1 Flash 1017(from Kimi K3.1 Pro)": 1746,
                 "Ling-3.1-flash": 1673,
                 "GLM 5.3(from Kimi K3.1 Pro)": 1650,
@@ -3086,6 +3104,10 @@
             "name": "HLE-Diamond",
             "scores": {
                 "GPT-6.3 Astra(from aa)": 0.75,
+                "GPT-6.1 Sol(from aa)": 0.59,
+                "GPT-6.1 Terra(from aa)": 0.47,
+                "Claude Opus 5.5(from aa)": 0.68,
+                "Claude Sonnet 5.5(from aa)": 0.53,
                 "GLM 5.4(from aa)": 0.37,
                 "Gemini 4 Neon": 0.713,
                 "GPT-6.2 Astra": 0.72,
@@ -3094,7 +3116,7 @@
                 "Gemini 4 Hydrogen": 0.59,
                 "Gemini 4 Argon": 0.57,
                 "Claude Fable 5.2": 0.8,
-                "Kimi K3.1 Pro(from official)": 0.295
+                "Kimi K3.1 Pro(from aa)": 0.37
             }
         },
         
@@ -3341,6 +3363,7 @@
             "name": "OSWorld 2.1",
             "info":"Patrial score/ batch tool enabled",
             "scores": {
+                "DeepSeek V4.1 Flash 1214": 0.833,
                 "MiniMax M4": 0.8,
                 "Gemini 4 Hydrogen": 0.776,
                 "Claude Fable 5.2": 0.893,
@@ -3349,8 +3372,9 @@
                 "Gemini 4 Argon(from Gemini 4 Carbon)": 0.747,
                 "GPT-6.1 Terra": 0.742,
                 "GPT-6.1 Sol(from GPT-6.1 Terra)": 0.78,
+                "GPT-6.2 Sol(from DeepSeek V4.1 Flash 1214)": 0.755,
                 "Kimi K3.1 Pro": 0.796,
-                "DeepSeek V4.1 Flash 1017(from Kimi K3.1 Pro)": 0.693,
+                "DeepSeek V4.1 Flash 1017(from DeepSeek V4.1 Flash 1214)": 0.749,
                 "Muse Wonder": 0.726,
                 "Claude Fable 5.1(from Muse Wonder)": 0.807,
                 "GPT-6 Astra(from GPT-6.1 Terra)": 0.809,
@@ -3358,7 +3382,7 @@
                 "Claude Haiku 4.5(from Claude Haiku 5.5)": 0.157,
                 "Claude Sonnet 5.5": 0.801,
                 "Claude Sonnet 5(from Claude Sonnet 5.5)": 0.57,
-                "Claude Opus 5.5(from Claude Sonnet 5.5)": 0.818
+                "Claude Opus 5.5(from DeepSeek V4.1 Flash 1214)": 0.872
             }
         },
         {
@@ -3422,6 +3446,7 @@
             "name": "MMMU Pro",
             "info": "not with python",
             "scores": {
+                "GPT-6.3 Astra(from aa)": 0.88,
                 "GLM 5.4(from aa)": 0.79,
                 "Ling-3.2-air": 0.79,
                 "Hy 4": 0.786,
@@ -3440,6 +3465,7 @@
                 "GPT-5.6 Terra": 0.807,
                 "GPT-5.6 Luna": 0.784,
                 "Seed 2.1 Pro": 0.816,
+                "Claude Opus 5.5(from aa)": 0.87,
                 "Claude Fable 5(from Kimi K3)": 0.812,
                 "Qwen 3.7 Plus": 0.79,
                 "Claude Opus 4.8(from Kimi K3)": 0.789,
@@ -3707,6 +3733,9 @@
             "name": "gdp.pdf",
             "info": "no tool",
             "scores": {
+                "Claude Opus 5.5(from aa)": 0.288,
+                "GPT-6.2 Sol(from aa)": 0.3,
+                "GPT-6.2 Terra(from aa)": 0.286,
                 "GLM 5.4(from aa)": 0.22,
                 "Ling-3.2-air": 0.16,
                 "Kimi K3.1 Pro": 0.346,
