@@ -4,6 +4,32 @@
     ],
     "models": [
         {
+            "brand": "Anthropic",
+            "model": "Claude Opus 5.6",
+            "time": "2026/12/21",
+            "input": ["text", "image", "pdf"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 128000,
+            "inputPrice": "$4",
+            "inputCachedPrice": "$0.2",
+            "outputPrice": "$20",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
+            "brand": "Anthropic",
+            "model": "Claude Sonnet 5.6",
+            "time": "2026/12/21",
+            "input": ["text", "image", "pdf"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 128000,
+            "inputPrice": "$2",
+            "inputCachedPrice": "$0.1",
+            "outputPrice": "$10",
+            "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        },
+        {
             "brand": "DeepSeek",
             "model": "DeepSeek V4.1 Flash 1214",
             "time": "2026/12/14",
@@ -2004,6 +2030,17 @@
     ],
     "benchmarks": [
         {
+            "name": "AutomationBench 1.5",
+            "info": "score",
+            "scores": {
+                "Claude Opus 5.6": 0.63,
+                "Claude Sonnet 5.6": 0.5,
+                "GPT-6.3 Astra(from Claude Opus 5.6)": 0.45,
+                "Gemini Helium(from Claude Opus 5.6)": 0.52,
+                "Gemini 4 Neon(from Claude Opus 5.6)": 0.71
+            }
+        },
+        {
             "name": "AutomationBench 1.0.6",
             "info": "score",
             "scores": {
@@ -2532,6 +2569,10 @@
             "name": "FrontierCode 2",
             "info": "official score https://cognition.com/blog/frontier-code-2.0",
             "scores": {
+                "Claude Opus 5.6": 0.576,
+                "Claude Sonnet 5.6": 0.521,
+                "GPT-6.3 Astra(from Claude Opus 5.6)": 0.441,
+                "Gemini Helium(from Claude Opus 5.6)": 0.37,
                 "Gemini 4 Neon": 0.462,
                 "GPT-6.2 Astra": 0.442,
                 "GPT-6.2 Sol": 0.438,
@@ -2646,6 +2687,9 @@
         {
             "name": "Terminal-Bench Science 0.1",
             "scores": {
+                "Claude Opus 5.6": 0.793,
+                "Claude Sonnet 5.6": 0.749,
+                "Gemini Helium(from Claude Opus 5.6)": 0.61,
                 "DeepSeek V4.1 Flash 1214": 0.465,
                 "GPT-6.3 Astra": 0.789,
                 "MiniMax M4": 0.429,
@@ -2680,6 +2724,9 @@
         {
             "name": "Terminal-Bench 4.1",
             "scores": {
+                "Claude Opus 5.6": 0.73,
+                "Claude Sonnet 5.6": 0.679,
+                "Gemini Helium(from Claude Opus 5.6)": 0.6,
                 "DeepSeek V4.1 Flash 1214": 0.611,
                 "DeepSeek V4.1 Flash 1017(from DeepSeek V4.1 Flash 1214)": 0.389,
                 "GPT-6.3 Astra": 0.673,
