@@ -4,6 +4,18 @@
     ],
     "models": [
         {
+            "brand": "Moonshot",
+            "model": "Kimi K3.2 Flash",
+            "time": "2026/12/22",
+            "input": ["text", "image", "video"],
+            "output": ["text"],
+            "context": 1000000,
+            "inputPrice": "￥13",
+            "inputCachedPrice": "￥1.3",
+            "outputPrice": "￥68",
+            "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+        },
+        {
             "brand": "Anthropic",
             "model": "Claude Opus 5.6",
             "time": "2026/12/21",
@@ -2089,6 +2101,10 @@
         {
             "name": "GPQA Diamond",
             "scores": {
+                "Kimi K3.2 Flash": 0.932,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.922,
+                "MiniMax M4(from Kimi K3.2 Flash)": 0.91,
+                "Claude Opus 5.5(from Kimi K3.2 Flash)": 0.941,
                 "GPT-6.3 Astra": 0.966,
                 "GPT-6.2 Astra": 0.97,
                 "GPT-6.2 Sol": 0.96,
@@ -2300,6 +2316,7 @@
             "name": "SWE-SWEEP",
             "info": "mini swe harness",
             "scores": {
+                "Kimi K3.2 Flash": 0.138,
                 "DeepSeek V4.1 Flash 1214": 0.131,
                 "MiniMax M4": 0.039,
                 "Kimi K3.1 Pro(from MiniMax M4)": 0.029,
@@ -2423,10 +2440,24 @@
                 "Large 4": 0.59
             }
         },
+         {
+            "name": "BenchCAD 2.1",
+            "info": "with tool",
+            "scores": {
+                "Kimi K3.2 Flash": 0.423,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.356,
+                "MiniMax M4(from Kimi K3.2 Flash)": 0.321,
+                "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.731,
+                "Claude Opus 5.5(from Kimi K3.2 Flash)": 0.653,
+                "Claude Opus 5.6": 0.914,
+                "Claude Sonnet 5.6": 0.82
+            }
+        },
         {
             "name": "Chartography",
             "info": "no tool",
             "scores": {
+                "Kimi K3.2 Flash": 0.596,
                 "Gemini 4 Neon": 0.735,
                 "GPT-6.2 Sol(from Gemini 4 Neon)": 0.751,
                 "GPT-6.2 Astra(from Offcial)": 0.907,
@@ -2439,10 +2470,21 @@
                 "Gemini 4 Argon": 0.716,
                 "GPT-6 Astra(from Gemini 4 Argon)": 0.71,
                 "Claude Fable 5.1(from Gemini 4 Argon)": 0.462,
+                "Claude Opus 5.5(from Kimi K3.2 Flash)": 0.644,
                 "Claude Sonnet 5.5": 0.616,
                 "Claude Sonnet 5(from Claude Sonnet 5.5)": 0.156,
-                "GPT-6 Sol(from Claude Sonnet 5.5)": 0.536,
-                "Claude Opus 5.5(fromClaude Sonnet 5.5)": 0.644
+                "GPT-6 Sol(from Claude Sonnet 5.5)": 0.536
+            }
+        },
+        {
+            "name": "Chartography(python)",
+            "info": "python tool",
+            "scores": {
+                "Kimi K3.2 Flash": 0.884,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.836,
+                "MiniMax M4(from Kimi K3.2 Flash)": 0.774,
+                "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.892,
+                "Claude Opus 5.5(from Kimi K3.2 Flash)": 0.89
             }
         },
         {
@@ -2557,6 +2599,10 @@
         {
             "name": "FrontierSWE 2",
             "scores": {
+                "Kimi K3.2 Flash": 0.462,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.397,
+                "MiniMax M4(from Kimi K3.2 Flash)": 0.388,
+                "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.488,
                 "Claude Fable 5.2": 0.699,
                 "Claude Fable 5.1(from Claude Fable 5.2)": 0.563,
                 "Claude Opus 5.5(from Claude Fable 5.2)": 0.623,
@@ -2592,9 +2638,12 @@
             "name": "FrontierCode-AA 2",
             "scores": {
                 "GPT-6.3 Astra": 0.484,
+                "Gemini 4 Carbon": 0.41,
                 "MiniMax M4": 0.33,
+                "DeepSeek V4.1 Flash 1214": 0.28,
+                "Qwen 4 Max": 0.26,
                 "GLM 5.4(from aa)": 0.28,
-                "Muse Wonder": 0.28,
+                "Muse Wonder": 0.38,
                 "GPT-6.1 Terra(from aa)": 0.421,
                 "GPT-6.1 Sol(from aa)": 0.406,
                 "Kimi K3.1 Pro(from MiniMax M4)": 0.255,
@@ -2658,6 +2707,9 @@
             "name": "Program Bench",
             "info": "almost resolved",
             "scores": {
+                "Kimi K3.2 Flash": 0.545,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.52,
+                "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.66,
                 "MiniMax M4": 0.4,
                 "Ling-3.2-air": 0.115,
                 "Qwen 4 Max": 0.315,
@@ -2687,6 +2739,7 @@
         {
             "name": "Terminal-Bench Science 0.1",
             "scores": {
+                "Kimi K3.2 Flash": 0.471,
                 "Claude Opus 5.6": 0.793,
                 "Claude Sonnet 5.6": 0.749,
                 "Gemini Helium(from Claude Opus 5.6)": 0.61,
@@ -2724,6 +2777,7 @@
         {
             "name": "Terminal-Bench 4.1",
             "scores": {
+                "Kimi K3.2 Flash": 0.606,
                 "Claude Opus 5.6": 0.73,
                 "Claude Sonnet 5.6": 0.679,
                 "Gemini Helium(from Claude Opus 5.6)": 0.6,
@@ -3150,6 +3204,10 @@
         {
             "name": "HLE-Diamond",
             "scores": {
+                "Kimi K3.2 Flash": 0.39,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.331,
+                "MiniMax M4(from Kimi K3.2 Flash)": 0.437,
+                "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.64,
                 "GPT-6.3 Astra(from aa)": 0.75,
                 "GPT-6.1 Sol(from aa)": 0.59,
                 "GPT-6.1 Terra(from aa)": 0.47,
@@ -3188,6 +3246,9 @@
             "name": "Agents' Last Exam(v1.1 pass)",
             "info": "ale pass",
             "scores": {
+                "Kimi K3.2 Flash": 0.421,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.418,
+                "MiniMax M4(from Kimi K3.2 Flash)": 0.377,
                 "Qwen 4 Max": 0.467,
                 "GPT-6.2 Astra": 0.475,
                 "GPT-6.2 Sol": 0.418,
@@ -3410,6 +3471,7 @@
             "name": "OSWorld 2.1",
             "info":"Patrial score/ batch tool enabled",
             "scores": {
+                "Kimi K3.2 Flash": 0.821,
                 "DeepSeek V4.1 Flash 1214": 0.833,
                 "MiniMax M4": 0.8,
                 "Gemini 4 Hydrogen": 0.776,
@@ -3493,6 +3555,10 @@
             "name": "MMMU Pro",
             "info": "not with python",
             "scores": {
+                "Kimi K3.2 Flash": 0.839,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.823,
+                "MiniMax M4(from Kimi K3.2 Flash)": 0.813,
+                "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.876,
                 "GPT-6.3 Astra(from aa)": 0.88,
                 "GLM 5.4(from aa)": 0.79,
                 "Ling-3.2-air": 0.79,
@@ -3562,6 +3628,9 @@
         {
             "name": "Apex Agents 1.1(pass@1)",
             "scores": {
+                "Kimi K3.2 Flash": 0.762,
+                "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.74,
+                "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.666,
                 "Qwen 4 Max": 0.721,
                 "ERNIE 5.5 Flash Preview": 0.642,
                 "Hy 4": 0.752,
