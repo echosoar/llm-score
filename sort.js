@@ -25,8 +25,10 @@ data.benchmarks.forEach(benchmark => {
   }
 });
 
-// 归一化强度的平滑项：共同评测越少，强度压得越低
-const strengthSmoothing = 4;
+// 单项评测相对分差的上限，避免个别评测的大幅领先决定整体结果
+const marginCap = 0.2;
+// 共同评测数达到该值的胜负关系优先确定名次，不足的只用于排定还没有先后关系的模型
+const minSharedCount = 2;
 const victories = [];
 
 data.models.forEach(model => {
@@ -55,44 +57,38 @@ data.models.forEach(model => {
         if (otherModel.model === model.model) {
             return;
         }
-        let aWinScore = 0;
-        let aWinCount = 0;
-        let bWinScore = 0;
-        let bWinCount = 0;
+        let winCount = 0;
+        let loseCount = 0;
         let sharedCount = 0;
+        let marginSum = 0;
         data.benchmarks.forEach(benchmark => {
             const aScore = benchmark.scores[model.model];
             const bScore = benchmark.scores[otherModel.model];
             if (aScore === undefined || bScore === undefined) return;
+            const margin = (bScore - aScore) / ((aScore + bScore) / 2 || 1);
             sharedCount += 1;
-            const midScore = (aScore + bScore) / 2;
-            if (aScore > bScore) {
-                aWinScore += (aScore - bScore) / midScore;
-                aWinCount += 1;
-            } else if (bScore > aScore) {
-                bWinScore += (bScore - aScore) / midScore;
-                bWinCount += 1;
-            }
+            if (margin > 0) winCount += 1;
+            if (margin < 0) loseCount += 1;
+            marginSum += Math.max(-marginCap, Math.min(marginCap, margin));
         });
-        let  aWin = aWinCount ? aWinScore / aWinCount : 0;
-        let  bWin = bWinCount ? bWinScore / bWinCount : 0;
-        // 强度 = 净胜场 / (共同评测数 + 平滑项)；胜场持平时强度为 0，由平均分差决定胜负
-        const strength = (bWinCount - aWinCount) / (sharedCount + strengthSmoothing);
-        const margin = bWin - aWin;
-        if (strength > 0 || (strength === 0 && margin > 0)) {
+        if (!sharedCount) return;
+        // 胜场多者胜；胜场持平时看限幅后的平均分差。强度为限幅后的平均分差
+        const strength = marginSum / sharedCount;
+        if (winCount > loseCount || (winCount === loseCount && strength > 0)) {
             betterThanCurrentModels.push(otherModel.model);
-            victories.push({ winner: otherModel.model, loser: model.model, strength, margin });
+            victories.push({ winner: otherModel.model, loser: model.model, strength, sharedCount });
         }
     });
     model.betterThanCurrentModels = betterThanCurrentModels;
 });
 
 
-// sort：Ranked Pairs。按证据从强到弱加入胜负关系，会成环的跳过，再对得到的无环图做拓扑排序（从弱到强）
+// sort：Ranked Pairs。按强度从大到小确认胜负关系，与已确认关系成环的跳过
 const modelNames = data.models.map(model => model.model);
 const nameToModel = new Map(data.models.map(model => [model.model, model]));
 const outEdges = new Map(modelNames.map(name => [name, new Set()])); // name 战胜的模型
 const beatersCount = new Map(data.models.map(model => [model.model, model.betterThanCurrentModels.length])); // 战胜 name 的模型数
+const hasScores = name => Object.keys(nameToModel.get(name).currentBenchmarksScores).length > 0;
 
 const canReach = (from, to) => {
     const visited = new Set([from]);
@@ -109,32 +105,31 @@ const canReach = (from, to) => {
     return false;
 };
 
-const victoryKey = victory => `${victory.winner}\0${victory.loser}`;
 victories.sort((a, b) =>
-    b.strength - a.strength || b.margin - a.margin || victoryKey(a).localeCompare(victoryKey(b)));
+    (b.sharedCount >= minSharedCount) - (a.sharedCount >= minSharedCount) ||
+    b.strength - a.strength ||
+    a.winner.localeCompare(b.winner) || a.loser.localeCompare(b.loser));
 victories.forEach(({ winner, loser }) => {
     if (!canReach(loser, winner)) {
         outEdges.get(winner).add(loser);
     }
 });
 
-const hasScores = name => Object.keys(nameToModel.get(name).currentBenchmarksScores).length > 0;
-const placed = new Set();
-const sortedNames = [];
-const remainingOutCount = name =>
-    [...outEdges.get(name)].filter(target => !placed.has(target)).length;
-
-while (placed.size < modelNames.length) {
-    const unplaced = modelNames.filter(name => !placed.has(name));
-    const candidates = unplaced.filter(name => remainingOutCount(name) === 0);
-    // 没有任何评测数据的模型没有胜负关系，固定排在最弱端
-    candidates.sort((a, b) =>
-        hasScores(a) - hasScores(b) ||
-        beatersCount.get(b) - beatersCount.get(a) || a.localeCompare(b, 'zh-CN'));
-    const next = candidates[0];
-    placed.add(next);
-    sortedNames.push(next);
+// 从强到弱做拓扑排序；没有任何评测数据的模型排在最后
+const remaining = new Set(modelNames);
+const strongestFirst = [];
+while (remaining.size) {
+    const beaten = new Set();
+    remaining.forEach(name => outEdges.get(name).forEach(target => beaten.add(target)));
+    const [next] = [...remaining]
+        .filter(name => !beaten.has(name))
+        .sort((a, b) => hasScores(b) - hasScores(a) ||
+            beatersCount.get(a) - beatersCount.get(b) || a.localeCompare(b));
+    remaining.delete(next);
+    strongestFirst.push(next);
 }
+// 下面的分数从弱到强累加
+const sortedNames = strongestFirst.reverse();
 
 data.models = sortedNames.map(name => nameToModel.get(name));
 
