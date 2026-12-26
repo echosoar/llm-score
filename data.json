@@ -2046,6 +2046,8 @@
             "info": "score",
             "scores": {
                 "Claude Opus 5.6": 0.63,
+                "Claude Fable 5.2(from Claude Opus 5.6)": 0.45,
+                "Claude Opus 5.5(from Claude Opus 5.6)": 0.27,
                 "Claude Sonnet 5.6": 0.5,
                 "GPT-6.3 Astra(from Claude Opus 5.6)": 0.45,
                 "Gemini Helium(from Claude Opus 5.6)": 0.52,
@@ -2450,6 +2452,7 @@
                 "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.731,
                 "Claude Opus 5.5(from Kimi K3.2 Flash)": 0.653,
                 "Claude Opus 5.6": 0.914,
+                "Claude Fable 5.2": 0.835,
                 "Claude Sonnet 5.6": 0.82
             }
         },
@@ -2781,6 +2784,7 @@
                 "Claude Opus 5.6": 0.73,
                 "Claude Sonnet 5.6": 0.679,
                 "Gemini Helium(from Claude Opus 5.6)": 0.6,
+                "Gemini Neon(from Claude Opus 5.6)": 0.652,
                 "DeepSeek V4.1 Flash 1214": 0.611,
                 "DeepSeek V4.1 Flash 1017(from DeepSeek V4.1 Flash 1214)": 0.389,
                 "GPT-6.3 Astra": 0.673,
@@ -2795,8 +2799,8 @@
                 "Kimi K3.1 Pro(from MiniMax M4)": 0.682,
                 "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.323,
                 "GLM 5.3(from MiniMax M4)": 0.409,
-                "Claude Fable 5.2(from MiniMax M4)": 0.616,
-                "Claude Opus 5.5(from DeepSeek V4.1 Flash 1214)": 0.664
+                "Claude Fable 5.2(from Claude Opus 5.6)": 0.68,
+                "Claude Opus 5.5(from Claude Opus 5.6)": 0.692
             }
         },
         {
@@ -3204,6 +3208,8 @@
         {
             "name": "HLE-Diamond",
             "scores": {
+                "Claude Opus 5.6(from aa)": 0.76,
+                "Claude Sonnet 5.6(from aa)": 0.66,
                 "Kimi K3.2 Flash": 0.39,
                 "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.331,
                 "MiniMax M4(from Kimi K3.2 Flash)": 0.437,

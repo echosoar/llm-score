@@ -5,12 +5,16 @@
       "info": "score",
       "scores": {
         "Claude Opus 5.6": 0.63,
+        "Claude Fable 5.2": 0.45,
+        "Claude Opus 5.5": 0.27,
         "Claude Sonnet 5.6": 0.5,
         "GPT-6.3 Astra": 0.45,
         "Gemini Helium": 0.52,
         "Gemini 4 Neon": 0.71
       },
       "fromSources": {
+        "Claude Fable 5.2": "Claude Opus 5.6",
+        "Claude Opus 5.5": "Claude Opus 5.6",
         "GPT-6.3 Astra": "Claude Opus 5.6",
         "Gemini Helium": "Claude Opus 5.6",
         "Gemini 4 Neon": "Claude Opus 5.6"
@@ -525,6 +529,7 @@
         "GPT-6.2 Sol": 0.731,
         "Claude Opus 5.5": 0.653,
         "Claude Opus 5.6": 0.914,
+        "Claude Fable 5.2": 0.835,
         "Claude Sonnet 5.6": 0.82
       },
       "fromSources": {
@@ -987,6 +992,7 @@
         "Claude Opus 5.6": 0.73,
         "Claude Sonnet 5.6": 0.679,
         "Gemini Helium": 0.6,
+        "Gemini Neon": 0.652,
         "DeepSeek V4.1 Flash 1214": 0.611,
         "DeepSeek V4.1 Flash 1017": 0.323,
         "GPT-6.3 Astra": 0.673,
@@ -1000,11 +1006,12 @@
         "Step 5 Preview": 0.338,
         "Kimi K3.1 Pro": 0.682,
         "GLM 5.3": 0.409,
-        "Claude Fable 5.2": 0.616,
-        "Claude Opus 5.5": 0.664
+        "Claude Fable 5.2": 0.68,
+        "Claude Opus 5.5": 0.692
       },
       "fromSources": {
         "Gemini Helium": "Claude Opus 5.6",
+        "Gemini Neon": "Claude Opus 5.6",
         "DeepSeek V4.1 Flash 1017": "MiniMax M4",
         "GPT-6.2 Astra": "GPT-6.3 Astra",
         "GLM 5.4": "aa",
@@ -1013,8 +1020,8 @@
         "GPT-6.2 Sol": "DeepSeek V4.1 Flash 1214",
         "Kimi K3.1 Pro": "MiniMax M4",
         "GLM 5.3": "MiniMax M4",
-        "Claude Fable 5.2": "MiniMax M4",
-        "Claude Opus 5.5": "DeepSeek V4.1 Flash 1214"
+        "Claude Fable 5.2": "Claude Opus 5.6",
+        "Claude Opus 5.5": "Claude Opus 5.6"
       }
     },
     {
@@ -1519,6 +1526,8 @@
     {
       "name": "HLE-Diamond",
       "scores": {
+        "Claude Opus 5.6": 0.76,
+        "Claude Sonnet 5.6": 0.66,
         "Kimi K3.2 Flash": 0.39,
         "DeepSeek V4.1 Flash 1214": 0.331,
         "MiniMax M4": 0.437,
@@ -1538,6 +1547,8 @@
         "Kimi K3.1 Pro": 0.37
       },
       "fromSources": {
+        "Claude Opus 5.6": "aa",
+        "Claude Sonnet 5.6": "aa",
         "DeepSeek V4.1 Flash 1214": "Kimi K3.2 Flash",
         "MiniMax M4": "Kimi K3.2 Flash",
         "GPT-6.2 Sol": "Kimi K3.2 Flash",
@@ -16822,6 +16833,7 @@
         "outputPrice": "$20",
         "url": "https://www.anthropic.com/claude-opus-5-5",
         "currentBenchmarksScores": {
+          "AutomationBench 1.5": 0.27,
           "AutomationBench 1.0.6": 0.424,
           "AutomationBench 1.0.6 Pass": 0.588,
           "GPQA Diamond": 0.941,
@@ -16838,7 +16850,7 @@
           "Frontier Finance": 0.591,
           "Program Bench": 0.705,
           "Terminal-Bench Science 0.1": 0.587,
-          "Terminal-Bench 4.1": 0.664,
+          "Terminal-Bench 4.1": 0.692,
           "Terminal-Bench 4": 0.664,
           "BrowseComp": 0.908,
           "GDPval-AA 2.1": 1866,
@@ -16858,6 +16870,7 @@
           "gdp.pdf": 0.288
         },
         "currentBenchmarksFrom": {
+          "AutomationBench 1.5": "Claude Opus 5.6",
           "AutomationBench 1.0.6 Pass": "Hy 4",
           "GPQA Diamond": "Kimi K3.2 Flash",
           "JobBench": "Muse Wonder",
@@ -16870,7 +16883,7 @@
           "FrontierCode-AA 2": "MiniMax M4",
           "Frontier Finance": "MiniMax M4",
           "Program Bench": "Muse Wonder",
-          "Terminal-Bench 4.1": "DeepSeek V4.1 Flash 1214",
+          "Terminal-Bench 4.1": "Claude Opus 5.6",
           "BrowseComp": "Kimi K3.1 Pro",
           "HLE-Diamond": "aa",
           "Agents' Last Exam(v1.1 score)": "Gemini 4 Carbon",
@@ -16894,9 +16907,9 @@
           "Claude Fable 5.2",
           "Gemini 4 Carbon"
         ],
-        "rank": 59.468325535707756
+        "rank": 59.47929375448086
       },
-      "rank": 59.468325535707756
+      "rank": 59.47929375448086
     },
     {
       "modelInfo": {
@@ -16939,9 +16952,9 @@
           "GPT-6.2 Astra",
           "Claude Fable 5.2"
         ],
-        "rank": 59.99171745460441
+        "rank": 60.00268567337751
       },
-      "rank": 59.99171745460441
+      "rank": 60.00268567337751
     },
     {
       "modelInfo": {
@@ -16984,13 +16997,12 @@
         },
         "betterThanCurrentModels": [
           "Claude Opus 5.6",
-          "Claude Sonnet 5.6",
           "GPT-6.2 Astra",
           "Claude Fable 5.2"
         ],
-        "rank": 60.14499794765121
+        "rank": 60.155966166424314
       },
-      "rank": 60.14499794765121
+      "rank": 60.155966166424314
     },
     {
       "modelInfo": {
@@ -17030,11 +17042,12 @@
         "betterThanCurrentModels": [
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
-          "GPT-6.3 Astra"
+          "GPT-6.3 Astra",
+          "Claude Fable 5.2"
         ],
-        "rank": 60.39040770927827
+        "rank": 60.40137592805137
       },
-      "rank": 60.39040770927827
+      "rank": 60.40137592805137
     },
     {
       "modelInfo": {
@@ -17079,55 +17092,9 @@
           "Gemini 4 Neon",
           "Claude Fable 5.2"
         ],
-        "rank": 60.5094818662838
+        "rank": 60.5204500850569
       },
-      "rank": 60.5094818662838
-    },
-    {
-      "modelInfo": {
-        "brand": "Anthropic",
-        "model": "Claude Fable 5.2",
-        "time": "2026/11/09",
-        "input": [
-          "text",
-          "image",
-          "pdf"
-        ],
-        "output": [
-          "text"
-        ],
-        "context": 1000000,
-        "generate": 128000,
-        "inputPrice": "$8",
-        "inputCachedPrice": "$0.2",
-        "outputPrice": "$40",
-        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
-        "currentBenchmarksScores": {
-          "AutomationBench 1.0.6": 0.514,
-          "SWE-SWEEP": 0.123,
-          "Chartography": 0.734,
-          "FrontierSWE 2": 0.699,
-          "FrontierCode 2": 0.502,
-          "FrontierCode-AA 2": 0.488,
-          "Terminal-Bench Science 0.1": 0.746,
-          "Terminal-Bench 4.1": 0.616,
-          "Humanity's Last Exam(w/t)": 0.742,
-          "HLE-Diamond": 0.8,
-          "OSWorld 2.1": 0.893
-        },
-        "currentBenchmarksFrom": {
-          "SWE-SWEEP": "MiniMax M4",
-          "FrontierCode-AA 2": "MiniMax M4",
-          "Terminal-Bench 4.1": "MiniMax M4"
-        },
-        "betterThanCurrentModels": [
-          "Claude Opus 5.6",
-          "Claude Sonnet 5.6",
-          "GPT-6.2 Astra"
-        ],
-        "rank": 60.697855459982065
-      },
-      "rank": 60.697855459982065
+      "rank": 60.5204500850569
     },
     {
       "modelInfo": {
@@ -17153,14 +17120,67 @@
           "BenchCAD 2.1": 0.82,
           "FrontierCode 2": 0.521,
           "Terminal-Bench Science 0.1": 0.749,
-          "Terminal-Bench 4.1": 0.679
+          "Terminal-Bench 4.1": 0.679,
+          "HLE-Diamond": 0.66
+        },
+        "currentBenchmarksFrom": {
+          "HLE-Diamond": "aa"
+        },
+        "betterThanCurrentModels": [
+          "Claude Opus 5.6",
+          "Gemini 4 Neon",
+          "Claude Fable 5.2"
+        ],
+        "rank": 60.78671529346815
+      },
+      "rank": 60.78671529346815
+    },
+    {
+      "modelInfo": {
+        "brand": "Anthropic",
+        "model": "Claude Fable 5.2",
+        "time": "2026/11/09",
+        "input": [
+          "text",
+          "image",
+          "pdf"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 1000000,
+        "generate": 128000,
+        "inputPrice": "$8",
+        "inputCachedPrice": "$0.2",
+        "outputPrice": "$40",
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "currentBenchmarksScores": {
+          "AutomationBench 1.5": 0.45,
+          "AutomationBench 1.0.6": 0.514,
+          "SWE-SWEEP": 0.123,
+          "BenchCAD 2.1": 0.835,
+          "Chartography": 0.734,
+          "FrontierSWE 2": 0.699,
+          "FrontierCode 2": 0.502,
+          "FrontierCode-AA 2": 0.488,
+          "Terminal-Bench Science 0.1": 0.746,
+          "Terminal-Bench 4.1": 0.68,
+          "Humanity's Last Exam(w/t)": 0.742,
+          "HLE-Diamond": 0.8,
+          "OSWorld 2.1": 0.893
+        },
+        "currentBenchmarksFrom": {
+          "AutomationBench 1.5": "Claude Opus 5.6",
+          "SWE-SWEEP": "MiniMax M4",
+          "FrontierCode-AA 2": "MiniMax M4",
+          "Terminal-Bench 4.1": "Claude Opus 5.6"
         },
         "betterThanCurrentModels": [
           "Claude Opus 5.6"
         ],
-        "rank": 60.825181582820306
+        "rank": 60.99154850017148
       },
-      "rank": 60.825181582820306
+      "rank": 60.99154850017148
     },
     {
       "modelInfo": {
@@ -17186,12 +17206,16 @@
           "BenchCAD 2.1": 0.914,
           "FrontierCode 2": 0.576,
           "Terminal-Bench Science 0.1": 0.793,
-          "Terminal-Bench 4.1": 0.73
+          "Terminal-Bench 4.1": 0.73,
+          "HLE-Diamond": 0.76
+        },
+        "currentBenchmarksFrom": {
+          "HLE-Diamond": "aa"
         },
         "betterThanCurrentModels": [],
-        "rank": 61.15063116478601
+        "rank": 61.404181711933
       },
-      "rank": 61.15063116478601
+      "rank": 61.404181711933
     }
   ],
   "priceMap": {
@@ -17224,5 +17248,5 @@
     "Thinking Machines": "default.svg",
     "Agnes": "default.svg"
   },
-  "updatedAt": "2026-12-26T08:09:13.017Z"
+  "updatedAt": "2026-12-26T09:25:04.977Z"
 }
