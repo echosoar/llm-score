@@ -42,6 +42,45 @@
             "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
         },
         {
+            "brand": "Google",
+            "model": "Gemini Helium",
+            "time": "2026/12/18",
+            "input": ["text", "image", "video", "audio", "pdf"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 64000,
+            "inputPrice": "$1.5",
+            "inputCachedPrice": "$0.075",
+            "outputPrice": "$7.5",
+            "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+        },
+        {
+            "brand": "Mistral",
+            "model": "Mistral 5 Flash",
+            "time": "2026/12/17",
+            "input": ["text"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 64000,
+            "inputPrice": "$0.21",
+            "inputCachedPrice": "$0.025",
+            "outputPrice": "$0.6",
+            "url": "https://mistral.ai/news/mistral-5/"
+        },
+         {
+            "brand": "Mistral",
+            "model": "Mistral 5 Nano",
+            "time": "2026/12/17",
+            "input": ["text"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 64000,
+            "inputPrice": "$0.105",
+            "inputCachedPrice": "$0.0125",
+            "outputPrice": "$0.3",
+            "url": "https://mistral.ai/news/mistral-5/"
+        },
+        {
             "brand": "DeepSeek",
             "model": "DeepSeek V4.1 Flash 1214",
             "time": "2026/12/14",
@@ -65,6 +104,19 @@
             "inputCachedPrice": "$0.4",
             "outputPrice": "$40",
             "url": "https://openai.com/zh-Hans-CN/index/introducing-gpt-6-3-astra/"
+        },
+        {
+            "brand": "Meta",
+            "model": "Muse Ember 1.1",
+            "time": "2026/12/08",
+            "input": ["text", "image", "video", "audio"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 128000,
+            "inputPrice": "$0.07",
+            "inputCachedPrice": "$0.002",
+            "outputPrice": "$0.35",
+            "url": "https://research.meta.ai/blog/muse-ember-1-1"
         },
         {
             "brand": "MiniMax",
@@ -2046,6 +2098,8 @@
             "info": "score",
             "scores": {
                 "Claude Opus 5.6": 0.63,
+                "Claude Fable 5.2(from Claude Opus 5.6)": 0.45,
+                "Claude Opus 5.5(from Claude Opus 5.6)": 0.27,
                 "Claude Sonnet 5.6": 0.5,
                 "GPT-6.3 Astra(from Claude Opus 5.6)": 0.45,
                 "Gemini Helium(from Claude Opus 5.6)": 0.52,
@@ -2316,6 +2370,10 @@
             "name": "SWE-SWEEP",
             "info": "mini swe harness",
             "scores": {
+                "Gemini Helium": 0.091,
+                "Gemini 4 Hydrogen(from Gemini Helium)": 0.053,
+                "GPT-6.1 Terra(from Gemini Helium)": 0.062,
+                "Claude Sonnet 5.5(from Gemini Helium)": 0.061,
                 "Kimi K3.2 Flash": 0.138,
                 "DeepSeek V4.1 Flash 1214": 0.131,
                 "MiniMax M4": 0.039,
@@ -2450,6 +2508,7 @@
                 "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.731,
                 "Claude Opus 5.5(from Kimi K3.2 Flash)": 0.653,
                 "Claude Opus 5.6": 0.914,
+                "Claude Fable 5.2": 0.835,
                 "Claude Sonnet 5.6": 0.82
             }
         },
@@ -2615,8 +2674,12 @@
             "name": "FrontierCode 2",
             "info": "official score https://cognition.com/blog/frontier-code-2.0",
             "scores": {
+                "Mistral 5 Flash": 0.267,
+                "Mistral 5 Nano": 0.282,
+                "Large 4": 0.15,
+                "Ergo(from Mistral 5 Flash)": 0.288,
+                "DeepSeek V4.1 Flash 1214(from Mistral 5 Flash)": 0.284,
                 "Claude Opus 5.6": 0.576,
-                "Claude Sonnet 5.6": 0.521,
                 "GPT-6.3 Astra(from Claude Opus 5.6)": 0.441,
                 "Gemini Helium(from Claude Opus 5.6)": 0.37,
                 "Gemini 4 Neon": 0.462,
@@ -2637,6 +2700,8 @@
         {
             "name": "FrontierCode-AA 2",
             "scores": {
+                "Mistral 5 Flash": 0.25,
+                "Muse Ember 1.1": 0.297,
                 "GPT-6.3 Astra": 0.484,
                 "Gemini 4 Carbon": 0.41,
                 "MiniMax M4": 0.33,
@@ -2739,10 +2804,11 @@
         {
             "name": "Terminal-Bench Science 0.1",
             "scores": {
+                "Mistral 5 Flash(from aa)": 0.23,
+                "Gemini Helium": 0.61,
                 "Kimi K3.2 Flash": 0.471,
                 "Claude Opus 5.6": 0.793,
                 "Claude Sonnet 5.6": 0.749,
-                "Gemini Helium(from Claude Opus 5.6)": 0.61,
                 "DeepSeek V4.1 Flash 1214": 0.465,
                 "GPT-6.3 Astra": 0.789,
                 "MiniMax M4": 0.429,
@@ -2777,10 +2843,14 @@
         {
             "name": "Terminal-Bench 4.1",
             "scores": {
+                "Mistral 5 Flash(from aa)": 0.44,
+                "Gemini Helium": 0.6,
+                "Muse Ember 1.1": 0.54,
                 "Kimi K3.2 Flash": 0.606,
                 "Claude Opus 5.6": 0.73,
                 "Claude Sonnet 5.6": 0.679,
                 "Gemini Helium(from Claude Opus 5.6)": 0.6,
+                "Gemini Neon(from Claude Opus 5.6)": 0.652,
                 "DeepSeek V4.1 Flash 1214": 0.611,
                 "DeepSeek V4.1 Flash 1017(from DeepSeek V4.1 Flash 1214)": 0.389,
                 "GPT-6.3 Astra": 0.673,
@@ -2795,8 +2865,8 @@
                 "Kimi K3.1 Pro(from MiniMax M4)": 0.682,
                 "DeepSeek V4.1 Flash 1017(from MiniMax M4)": 0.323,
                 "GLM 5.3(from MiniMax M4)": 0.409,
-                "Claude Fable 5.2(from MiniMax M4)": 0.616,
-                "Claude Opus 5.5(from DeepSeek V4.1 Flash 1214)": 0.664
+                "Claude Fable 5.2(from Claude Opus 5.6)": 0.68,
+                "Claude Opus 5.5(from Claude Opus 5.6)": 0.692
             }
         },
         {
@@ -3204,6 +3274,9 @@
         {
             "name": "HLE-Diamond",
             "scores": {
+                "Gemini Helium": 0.647,
+                "Claude Opus 5.6(from aa)": 0.76,
+                "Claude Sonnet 5.6(from aa)": 0.66,
                 "Kimi K3.2 Flash": 0.39,
                 "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.331,
                 "MiniMax M4(from Kimi K3.2 Flash)": 0.437,
@@ -3229,6 +3302,7 @@
             "name": "Agents' Last Exam(v1.1 score)",
             "info": "ale score",
             "scores": {
+                "Gemini Helium": 0.743,
                 "Gemini 4 Neon": 0.758,
                 "GPT-6.2 Astra": 0.783,
                 "GPT-6.2 Sol": 0.73,
@@ -3263,6 +3337,7 @@
             "name": "Agents' Last Exam(score)",
             "info": "ale score",
             "scores": {
+                "Muse Ember 1.1": 0.664,
                 "GPT-6.1 Terra": 0.6,
                 "GPT-6.1 Sol(from GPT-6.1 Terra)": 0.586,
                 "GPT-6 Sol": 0.564,
@@ -3272,7 +3347,6 @@
                 "Claude Fable 5(from GPT-6 Astra)": 0.487,
                 "Claude Opus 5(from GPT-6 Astra)": 0.555,
                 "Qwen 3.8 Flash Next": 0.512,
-                "Qwen 3.8 27B(from Qwen 3.8 Flash Next)": 0.738,
                 "Qwen 3.8 27B": 0.429,
                 "Qwen 3.8 Max": 0.524,
                 "Qwen 3.7 Max": 0.346,
@@ -3471,6 +3545,7 @@
             "name": "OSWorld 2.1",
             "info":"Patrial score/ batch tool enabled",
             "scores": {
+                "Muse Ember 1.1": 0.757,
                 "Kimi K3.2 Flash": 0.821,
                 "DeepSeek V4.1 Flash 1214": 0.833,
                 "MiniMax M4": 0.8,
@@ -3849,10 +3924,15 @@
             "name": "gdp.pdf",
             "info": "no tool",
             "scores": {
+                "Mistral 5 Flash": 0.27,
+                "Mistral 5 Nano": 0.236,
+                "Large 4": 0.176,
+                "Ergo(from Mistral 5 Flash)": 0.162,
+                "Muse Ember 1.1": 0.274,
                 "Claude Opus 5.5(from aa)": 0.288,
                 "GPT-6.2 Sol(from aa)": 0.3,
                 "GPT-6.2 Terra(from aa)": 0.286,
-                "GLM 5.4(from aa)": 0.22,
+                "GLM 5.4(from aa)": 0.216,
                 "Ling-3.2-air": 0.16,
                 "Kimi K3.1 Pro": 0.346,
                 "DeepSeek V4.1 Flash 1017(from Kimi K3.1 Pro)": 0.346,

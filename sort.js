@@ -5,7 +5,7 @@ const inputPath = path.join(__dirname, 'data.json');
 
 const outputPath = path.join(__dirname, 'score.json');
 const data = JSON.parse(fs.readFileSync(inputPath, 'utf8'));
-const scorePi = 2.65;
+const scorePi = 2;
 
 // strip from
 data.benchmarks.forEach(benchmark => {
@@ -25,7 +25,11 @@ data.benchmarks.forEach(benchmark => {
   }
 });
 
-const dominanceByModel = new Map();
+// 单项评测相对分差的上限，避免个别评测的大幅领先决定整体结果
+const marginCap = 0.2;
+// 共同评测数达到该值的胜负关系优先确定名次，不足的只用于排定还没有先后关系的模型
+const minSharedCount = 2;
+const victories = [];
 
 data.models.forEach(model => {
     const currentBenchmarksScores = {};
@@ -48,148 +52,84 @@ data.models.forEach(model => {
         model.currentBenchmarksFrom = currentBenchmarksFrom;
     }
 
-    const sameRanksModels = {};
+    const betterThanCurrentModels = [];
     data.models.forEach(otherModel => {
         if (otherModel.model === model.model) {
             return;
         }
-        let aWinScore = 0;
-        let aWinCount = 0;
-        let bWinScore = 0;
-        let bWinCount = 0;
+        let winCount = 0;
+        let loseCount = 0;
+        let sharedCount = 0;
+        let marginSum = 0;
         data.benchmarks.forEach(benchmark => {
             const aScore = benchmark.scores[model.model];
             const bScore = benchmark.scores[otherModel.model];
             if (aScore === undefined || bScore === undefined) return;
-            const midScore = (aScore + bScore) / 2;
-            if (aScore > bScore) {
-                aWinScore += (aScore - bScore) / midScore;
-                aWinCount += 1;
-            } else if (bScore > aScore) {
-                bWinScore += (bScore - aScore) / midScore;
-                bWinCount += 1;
-            }
+            const margin = (bScore - aScore) / ((aScore + bScore) / 2 || 1);
+            sharedCount += 1;
+            if (margin > 0) winCount += 1;
+            if (margin < 0) loseCount += 1;
+            marginSum += Math.max(-marginCap, Math.min(marginCap, margin));
         });
-        let  aWin = aWinCount ? aWinScore / aWinCount : 0;
-        let  bWin = bWinCount ? bWinScore / bWinCount : 0;
-        if (aWinCount != bWinCount) {
-            sameRanksModels[otherModel.model] = aWinCount - bWinCount;
-        } else if (aWin != bWin) {
-            sameRanksModels[otherModel.model] = aWin - bWin;
+        if (!sharedCount) return;
+        // 胜场多者胜；胜场持平时看限幅后的平均分差。强度为限幅后的平均分差
+        const strength = marginSum / sharedCount;
+        if (winCount > loseCount || (winCount === loseCount && strength > 0)) {
+            betterThanCurrentModels.push(otherModel.model);
+            victories.push({ winner: otherModel.model, loser: model.model, strength, sharedCount });
         }
     });
-    const rankModels = Object.keys(sameRanksModels);
-    model.betterThanCurrentModels = rankModels.filter(m => sameRanksModels[m] < 0);
-    dominanceByModel.set(model.model, sameRanksModels);
+    model.betterThanCurrentModels = betterThanCurrentModels;
 });
 
 
-// sort：拓扑排序，以直接胜负关系建图，从弱到强；成环时保留证据更强的边
+// sort：Ranked Pairs。按强度从大到小确认胜负关系，与已确认关系成环的跳过
 const modelNames = data.models.map(model => model.model);
 const nameToModel = new Map(data.models.map(model => [model.model, model]));
 const outEdges = new Map(modelNames.map(name => [name, new Set()])); // name 战胜的模型
-const edgeStrengths = new Map(modelNames.map(name => [name, new Map()]));
-const beatersCount = new Map(modelNames.map(name => [name, 0])); // 战胜 name 的模型数
+const beatersCount = new Map(data.models.map(model => [model.model, model.betterThanCurrentModels.length])); // 战胜 name 的模型数
+const hasScores = name => Object.keys(nameToModel.get(name).currentBenchmarksScores).length > 0;
 
-data.models.forEach(model => {
-    model.betterThanCurrentModels.forEach(beater => {
-        outEdges.get(beater).add(model.model);
-        edgeStrengths.get(beater).set(
-            model.model,
-            -dominanceByModel.get(model.model)[beater]
-        );
-        beatersCount.set(model.model, beatersCount.get(model.model) + 1);
-    });
+const canReach = (from, to) => {
+    const visited = new Set([from]);
+    const stack = [from];
+    while (stack.length) {
+        const name = stack.pop();
+        if (name === to) return true;
+        outEdges.get(name).forEach(target => {
+            if (visited.has(target)) return;
+            visited.add(target);
+            stack.push(target);
+        });
+    }
+    return false;
+};
+
+victories.sort((a, b) =>
+    (b.sharedCount >= minSharedCount) - (a.sharedCount >= minSharedCount) ||
+    b.strength - a.strength ||
+    a.winner.localeCompare(b.winner) || a.loser.localeCompare(b.loser));
+victories.forEach(({ winner, loser }) => {
+    if (!canReach(loser, winner)) {
+        outEdges.get(winner).add(loser);
+    }
 });
 
-const placed = new Set();
-const sortedNames = [];
-const remainingOutCount = name =>
-    [...outEdges.get(name)].filter(target => !placed.has(target)).length;
-
-const findCyclicComponents = unplaced => {
-    const unplacedSet = new Set(unplaced);
-    const visitedAt = new Map();
-    const lowLinks = new Map();
-    const stack = [];
-    const onStack = new Set();
-    const components = [];
-    let visitIndex = 0;
-
-    const visit = name => {
-        visitedAt.set(name, visitIndex);
-        lowLinks.set(name, visitIndex);
-        visitIndex += 1;
-        stack.push(name);
-        onStack.add(name);
-
-        outEdges.get(name).forEach(target => {
-            if (!unplacedSet.has(target)) return;
-            if (!visitedAt.has(target)) {
-                visit(target);
-                lowLinks.set(name, Math.min(lowLinks.get(name), lowLinks.get(target)));
-            } else if (onStack.has(target)) {
-                lowLinks.set(name, Math.min(lowLinks.get(name), visitedAt.get(target)));
-            }
-        });
-
-        if (lowLinks.get(name) !== visitedAt.get(name)) return;
-        const component = [];
-        let target;
-        do {
-            target = stack.pop();
-            onStack.delete(target);
-            component.push(target);
-        } while (target !== name);
-
-        if (component.length > 1 || outEdges.get(name).has(name)) {
-            components.push(component);
-        }
-    };
-
-    unplaced.forEach(name => {
-        if (!visitedAt.has(name)) visit(name);
-    });
-    return components;
-};
-
-const removeWeakestCycleEdge = unplaced => {
-    let weakestEdge;
-    findCyclicComponents(unplaced).forEach(component => {
-        const members = new Set(component);
-        component.forEach(source => {
-            outEdges.get(source).forEach(target => {
-                if (!members.has(target)) return;
-                const strength = edgeStrengths.get(source).get(target);
-                const candidate = { source, target, strength };
-                if (!weakestEdge || candidate.strength < weakestEdge.strength ||
-                    (candidate.strength === weakestEdge.strength &&
-                        `${candidate.source}\0${candidate.target}` < `${weakestEdge.source}\0${weakestEdge.target}`)) {
-                    weakestEdge = candidate;
-                }
-            });
-        });
-    });
-
-    if (!weakestEdge) {
-        throw new Error('Unable to break model ranking cycle');
-    }
-    outEdges.get(weakestEdge.source).delete(weakestEdge.target);
-};
-
-while (placed.size < modelNames.length) {
-    const unplaced = modelNames.filter(name => !placed.has(name));
-    const candidates = unplaced.filter(name => remainingOutCount(name) === 0);
-    if (!candidates.length) {
-        removeWeakestCycleEdge(unplaced);
-        continue;
-    }
-    candidates.sort((a, b) =>
-        beatersCount.get(b) - beatersCount.get(a) || a.localeCompare(b, 'zh-CN'));
-    const next = candidates[0];
-    placed.add(next);
-    sortedNames.push(next);
+// 从强到弱做拓扑排序；没有任何评测数据的模型排在最后
+const remaining = new Set(modelNames);
+const strongestFirst = [];
+while (remaining.size) {
+    const beaten = new Set();
+    remaining.forEach(name => outEdges.get(name).forEach(target => beaten.add(target)));
+    const [next] = [...remaining]
+        .filter(name => !beaten.has(name))
+        .sort((a, b) => hasScores(b) - hasScores(a) ||
+            beatersCount.get(a) - beatersCount.get(b) || a.localeCompare(b));
+    remaining.delete(next);
+    strongestFirst.push(next);
 }
+// 下面的分数从弱到强累加
+const sortedNames = strongestFirst.reverse();
 
 data.models = sortedNames.map(name => nameToModel.get(name));
 
