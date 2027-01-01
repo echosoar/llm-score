@@ -28,6 +28,7 @@
     - GLM 5.3 Flash: 48.8
 + Automation Bench AA
     "Gemini 4 Hydrogen": 0.761
+    - Ergo: 70.0
 + Banker ToolBench
     - MiniMax M3.1 Flash： 76.2
 + BenchCAD(no tool)
@@ -168,6 +169,7 @@
 + OfficeQA Pro v2
     - "Kimi K3.1 Pro": 0.644
     - ERNIE 5.5 Flash Preview：0.679
+    - Grok 5: 78.9
 + OneMillionBench(with tools)
     - hy4 preview: 65.4
 + OSWorld-2.0(Strict)
@@ -237,3 +239,40 @@
 + ZeroBench-main with tool
     - DeepSeek v4.1 flash 1017: 51.0
     - "Kimi K3.1 Pro": 0.63
++ CodeBench 4.1
+    - Grok 5: 67.5
++ TeslaBench
+    - Grok 5: 85.3
++ SWE-Marathon 1.2
+    - Grok 5: 85
++ FrontierRSI 1.2
+    - Grok 5: 83.44
++ GDPx 1.0
+    - Grok 5: 29.9
++ AA-Briefcase 1.1(Elo)
+    - Grok 5: 1822
+    - Ergo: 1615
++ DAYJOB: Finance
+    - Grok 5: 51.7
++ DeepFinance
+    - Grok 5: 63.1
++ Harvey LAB 2.0(Elo)
+    - Grok 5: 2186
++ LatchBio Suite
+    - Grok 5: 45.1
++ BenchBench-Protocols
+    - Grok 5: 64.3
++ DeepCVE
+    - Grok 5: 58.1
++ SpaceX GNC Eval
+    - Grok 5: 94.8
++ GDPval-AA 1.0(weighted score)
+    - Ergo: 86.2
++ FrontierML
+    - Ergo: 24.5
++ FMR-Bench AI SWE(internal)
+    - Ergo: 65.4
++ FMR-Bench Ultra Long Horizon(internal)
+    - Ergo: 20.5
++ FMR-Bench Code Quality(internal)
+    - Ergo: 32.1

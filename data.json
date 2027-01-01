@@ -4,6 +4,19 @@
     ],
     "models": [
         {
+            "brand": "xAI",
+            "model": "Grok 5",
+            "time": "2026/12/31",
+            "input": ["text", "image"],
+            "output": ["text"],
+            "context": 576000,
+            "params": 1800,
+            "inputPrice": "$2",
+            "inputCachedPrice": "$0.2",
+            "outputPrice": "$6",
+            "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
             "brand": "Moonshot",
             "model": "Kimi K3.2 Flash",
             "time": "2026/12/22",
@@ -132,6 +145,21 @@
             "inputCachedPrice": "$0.05",
             "outputPrice": "$3.1",
             "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+            "brand": "Amazon",
+            "model": "Ergo",
+            "time": "2026/12/01",
+            "input": ["text"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 131072,
+            "params": 1100,
+            "active": 55,
+            "inputPrice": "$1",
+            "inputCachedPrice": "$0.03",
+            "outputPrice": "$3",
+            "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
             "brand": "StepFun",
@@ -2549,6 +2577,13 @@
         {
             "name": "DeepSWE 1.1",
             "scores": {
+                "Ergo": 0.742,
+                "Muse Spark Open(from Ergo)": 0.566,
+                "Beam(from Ergo)": 0.42,
+                "Inkling 2 Small(from Ergo)": 0.673,
+                "Nemotron 3 Ultra(from Ergo)": 0.037,
+                "Claude Fable 5.2(from Ergo)": 0.752,
+                "Claude Opus 5.5(from Ergo)": 0.713,
                 "Step 5": 0.748,
                 "MAI Code 2": 0.732,
                 "MAI Code 2 fLASH": 0.599,
@@ -2658,6 +2693,19 @@
         {
             "name": "FrontierSWE 2",
             "scores": {
+                "Ergo": 0.315,
+                "Kimi K3.1 Pro(from Ergo)": 0.293,
+                "GLM 5.3(from Ergo)": 0.302,
+                "Large 4(from Ergo)": 0.158,
+                "Muse Spark Open(from Ergo)": 0.111,
+                "Beam(from Ergo)": 0.09,
+                "Inkling 2 Small(from Ergo)": 0.259,
+                "Nemotron 3 Ultra(from Ergo)": 0.036,
+                "GPT-5.5(from Ergo)": 0.093,
+                "Claude Opus 4.8(from Ergo)": 0.312,
+                "Grok 5": 0.719,
+                "Grok 4.7(from Grok 5)": 0.295,
+                "Gemini 4 Neon(from Grok 5)": 0.624,
                 "Kimi K3.2 Flash": 0.462,
                 "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.397,
                 "MiniMax M4(from Kimi K3.2 Flash)": 0.388,
@@ -2772,6 +2820,14 @@
             "name": "Program Bench",
             "info": "almost resolved",
             "scores": {
+                "Ergo": 0.235,
+                "Large 4(from Ergo)": 0.127,
+                "Muse Spark Open(from Ergo)": 0.02,
+                "Beam(from Ergo)": 0.025,
+                "Inkling 2 Small(from Ergo)": 0.122,
+                "Claude Fable 5.2(from Ergo)": 0.635,
+                "GPT-5.5(from Ergo)": 0.101,
+                "Claude Opus 4.8(from Ergo)": 0.217,
                 "Kimi K3.2 Flash": 0.545,
                 "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.52,
                 "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.66,
@@ -2804,6 +2860,16 @@
         {
             "name": "Terminal-Bench Science 0.1",
             "scores": {
+                "Ergo": 0.213,
+                "Large 4(from Ergo)": 0.031,
+                "Muse Spark Open(from Ergo)": 0.01,
+                "Beam(from Ergo)": 0.01,
+                "Inkling 2 Small(from Ergo)": 0.029,
+                "Nemotron 3 Ultra(from Ergo)": 0.002,
+                "GPT-5.5(from Ergo)": 0.063,
+                "Claude Opus 4.8(from Ergo)": 0.09,
+                "Grok 5": 0.786,
+                "Grok 4.7(from Grok 5)": 0.133,
                 "Mistral 5 Flash(from aa)": 0.23,
                 "Gemini Helium": 0.61,
                 "Kimi K3.2 Flash": 0.471,
@@ -2843,6 +2909,9 @@
         {
             "name": "Terminal-Bench 4.1",
             "scores": {
+                "Grok 5": 0.677,
+                "Grok 4.7(from Grok 5)": 0.253,
+                "Gemini 4 Neon(from Grok 5)": 0.652,
                 "Mistral 5 Flash(from aa)": 0.44,
                 "Gemini Helium": 0.6,
                 "Muse Ember 1.1": 0.54,
@@ -2872,6 +2941,13 @@
         {
             "name": "Terminal-Bench 4",
             "scores": {
+                "Ergo": 0.462,
+                "Muse Spark Open(from Ergo)": 0.051,
+                "Beam(from Ergo)": 0.045,
+                "Inkling 2 Small(from Ergo)": 0.129,
+                "Claude Fable 5.2(from Ergo)": 0.652,
+                "GPT-5.5(from Ergo)": 0.131,
+                "Claude Opus 4.8(from Ergo)": 0.208,
                 "Ling-3.2-air": 0.27,
                 "Qwen 4 Max": 0.485,
                 "ERNIE 5.5 Flash Preview": 0.465,
@@ -3274,6 +3350,8 @@
         {
             "name": "HLE-Diamond",
             "scores": {
+                "Grok 5": 0.602,
+                "Grok 4.7(from Grok 5)": 0.232,
                 "Gemini Helium": 0.647,
                 "Claude Opus 5.6(from aa)": 0.76,
                 "Claude Sonnet 5.6(from aa)": 0.66,
@@ -3703,6 +3781,10 @@
         {
             "name": "Apex Agents 1.1(pass@1)",
             "scores": {
+                "Grok 5": 0.84,
+                "Grok 4.7(from Grok 5)": 0.7,
+                "GPT-6.3 Astra(from Grok 5)": 0.799,
+                "Gemini 4 Neon(from Grok 5)": 0.829,
                 "Kimi K3.2 Flash": 0.762,
                 "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.74,
                 "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.666,
@@ -3978,6 +4060,7 @@
         "美团": "longcat-color.svg",
         "腾讯": "hunyuan-color.svg",
         "Thinking Machines": "default.svg",
-        "Agnes": "default.svg"
+        "Agnes": "default.svg",
+        "Amazon": "aws-color.svg"
     }
 }
