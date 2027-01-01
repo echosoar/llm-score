@@ -2500,6 +2500,25 @@
         "Claude Opus 4.8": "GPT-5.6 Sol",
         "Gemini 3.1 Pro": "GPT-5.6 Sol"
       }
+    },
+    {
+      "name": "OfficeQA Pro v2",
+      "info": "enterprise documents QA",
+      "scores": {
+        "Grok 5": 0.789,
+        "ERNIE 5.5 Flash Preview": 0.679,
+        "Kimi K3.1 Pro": 0.644
+      }
+    },
+    {
+      "name": "ExploitBench",
+      "info": "max capability score",
+      "scores": {
+        "Kimi K3.1 Pro": 0.747,
+        "Step 5": 0.6524,
+        "MiMo V2.6 Pro": 0.479,
+        "MiMo V2.6 Flash": 0.253
+      }
     }
   ],
   "models": [
@@ -14559,7 +14578,8 @@
           "Agents' Last Exam(pass)": 0.276,
           "Cybergym": 0.951,
           "OSWorld-Verified": 0.808,
-          "ExploitGym": 0.06
+          "ExploitGym": 0.06,
+          "ExploitBench": 0.253
         },
         "betterThanCurrentModels": [
           "Kimi K3.2 Flash",
@@ -14898,7 +14918,8 @@
           "Agents' Last Exam(pass)": 0.316,
           "Cybergym": 0.94,
           "OSWorld-Verified": 0.82,
-          "ExploitGym": 0.178
+          "ExploitGym": 0.178,
+          "ExploitBench": 0.479
         },
         "betterThanCurrentModels": [
           "Kimi K3.2 Flash",
@@ -15187,7 +15208,8 @@
           "MCPAtlas": 0.846,
           "Apex Agents 1.1(pass@1)": 0.642,
           "MMLU Pro": 0.784,
-          "NL2Repo": 0.648
+          "NL2Repo": 0.648,
+          "OfficeQA Pro v2": 0.679
         },
         "betterThanCurrentModels": [
           "Grok 5",
@@ -15444,7 +15466,8 @@
           "FrontierCode-AA 2": 0.251,
           "Terminal-Bench Science 0.1": 0.229,
           "Terminal-Bench 4.1": 0.444,
-          "ExploitGym": 0.1991
+          "ExploitGym": 0.1991,
+          "ExploitBench": 0.6524
         },
         "betterThanCurrentModels": [
           "Grok 5",
@@ -16417,7 +16440,9 @@
           "ExploitGym": 0.207,
           "BabyVision": 0.957,
           "NL2Repo Pro Bench": 0.403,
-          "gdp.pdf": 0.346
+          "gdp.pdf": 0.346,
+          "OfficeQA Pro v2": 0.644,
+          "ExploitBench": 0.747
         },
         "currentBenchmarksFrom": {
           "AutomationBench 1.0.6 Pass": "Hy 4",
@@ -17483,7 +17508,8 @@
           "Terminal-Bench Science 0.1": 0.786,
           "Terminal-Bench 4.1": 0.677,
           "HLE-Diamond": 0.602,
-          "Apex Agents 1.1(pass@1)": 0.84
+          "Apex Agents 1.1(pass@1)": 0.84,
+          "OfficeQA Pro v2": 0.789
         },
         "betterThanCurrentModels": [
           "Claude Opus 5.6",
@@ -17789,5 +17815,5 @@
     "Agnes": "default.svg",
     "Amazon": "aws-color.svg"
   },
-  "updatedAt": "2027-01-01T02:08:57.808Z"
+  "updatedAt": "2027-01-01T09:08:16.591Z"
 }

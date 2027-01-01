@@ -78,11 +78,6 @@
 + ERQA
     - Qwen 3.8 Omni Flash: 0.71
     - Qwen 3.8 Max 0902: 78.3
-+ Exploit Bench
-    "Kimi K3.1 Pro": 0.747
-    Step 5: 0.6524
-    "MiMo V2.6 Pro": 0.479,
-    "MiMo V2.6 Flash": 0.253,
 + FrontierMath Tier 4 v2
     - GPT‑6 Astra: 97.6
 + Frontier Finance
@@ -166,10 +161,6 @@
     - Kimi K3: 63.3
     - Kimi K3.1 Pro": 674
 
-+ OfficeQA Pro v2
-    - "Kimi K3.1 Pro": 0.644
-    - ERNIE 5.5 Flash Preview：0.679
-    - Grok 5: 78.9
 + OneMillionBench(with tools)
     - hy4 preview: 65.4
 + OSWorld-2.0(Strict)
