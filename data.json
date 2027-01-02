@@ -4,6 +4,19 @@
     ],
     "models": [
         {
+            "brand": "xAI",
+            "model": "Grok 5",
+            "time": "2026/12/31",
+            "input": ["text", "image"],
+            "output": ["text"],
+            "context": 576000,
+            "params": 1800,
+            "inputPrice": "$2",
+            "inputCachedPrice": "$0.2",
+            "outputPrice": "$6",
+            "url": "https://spacexsi.com/news/grok-5"
+        },
+        {
             "brand": "Moonshot",
             "model": "Kimi K3.2 Flash",
             "time": "2026/12/22",
@@ -132,6 +145,21 @@
             "inputCachedPrice": "$0.05",
             "outputPrice": "$3.1",
             "url": "https://www.minimax.io/blog/m4"
+        },
+        {
+            "brand": "Amazon",
+            "model": "Ergo",
+            "time": "2026/12/01",
+            "input": ["text"],
+            "output": ["text"],
+            "context": 1000000,
+            "generate": 131072,
+            "params": 1100,
+            "active": 55,
+            "inputPrice": "$1",
+            "inputCachedPrice": "$0.03",
+            "outputPrice": "$3",
+            "url": "https://www.aboutamazon.com/amazon-ergo"
         },
         {
             "brand": "StepFun",
@@ -2549,6 +2577,7 @@
         {
             "name": "DeepSWE 1.1",
             "scores": {
+                "Ergo": 0.742,
                 "Step 5": 0.748,
                 "MAI Code 2": 0.732,
                 "MAI Code 2 fLASH": 0.599,
@@ -2658,6 +2687,8 @@
         {
             "name": "FrontierSWE 2",
             "scores": {
+                "Ergo": 0.315,
+                "Grok 5": 0.719,
                 "Kimi K3.2 Flash": 0.462,
                 "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.397,
                 "MiniMax M4(from Kimi K3.2 Flash)": 0.388,
@@ -2772,6 +2803,7 @@
             "name": "Program Bench",
             "info": "almost resolved",
             "scores": {
+                "Ergo": 0.235,
                 "Kimi K3.2 Flash": 0.545,
                 "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.52,
                 "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.66,
@@ -2804,6 +2836,8 @@
         {
             "name": "Terminal-Bench Science 0.1",
             "scores": {
+                "Ergo": 0.213,
+                "Grok 5": 0.786,
                 "Mistral 5 Flash(from aa)": 0.23,
                 "Gemini Helium": 0.61,
                 "Kimi K3.2 Flash": 0.471,
@@ -2843,6 +2877,7 @@
         {
             "name": "Terminal-Bench 4.1",
             "scores": {
+                "Grok 5": 0.677,
                 "Mistral 5 Flash(from aa)": 0.44,
                 "Gemini Helium": 0.6,
                 "Muse Ember 1.1": 0.54,
@@ -2872,6 +2907,7 @@
         {
             "name": "Terminal-Bench 4",
             "scores": {
+                "Ergo": 0.462,
                 "Ling-3.2-air": 0.27,
                 "Qwen 4 Max": 0.485,
                 "ERNIE 5.5 Flash Preview": 0.465,
@@ -3274,6 +3310,7 @@
         {
             "name": "HLE-Diamond",
             "scores": {
+                "Grok 5": 0.602,
                 "Gemini Helium": 0.647,
                 "Claude Opus 5.6(from aa)": 0.76,
                 "Claude Sonnet 5.6(from aa)": 0.66,
@@ -3703,6 +3740,7 @@
         {
             "name": "Apex Agents 1.1(pass@1)",
             "scores": {
+                "Grok 5": 0.84,
                 "Kimi K3.2 Flash": 0.762,
                 "DeepSeek V4.1 Flash 1214(from Kimi K3.2 Flash)": 0.74,
                 "GPT-6.2 Sol(from Kimi K3.2 Flash)": 0.666,
@@ -3947,6 +3985,25 @@
                 "Claude Opus 4.8(from GPT-5.6 Sol)": 0.225,
                 "Gemini 3.1 Pro(from GPT-5.6 Sol)": 0.167
             }
+        },
+        {
+            "name": "OfficeQA Pro v2",
+            "info": "enterprise documents QA",
+            "scores": {
+                "Grok 5": 0.789,
+                "ERNIE 5.5 Flash Preview": 0.679,
+                "Kimi K3.1 Pro": 0.644
+            }
+        },
+        {
+            "name": "ExploitBench",
+            "info": "max capability score",
+            "scores": {
+                "Kimi K3.1 Pro": 0.747,
+                "Step 5": 0.6524,
+                "MiMo V2.6 Pro": 0.479,
+                "MiMo V2.6 Flash": 0.253
+            }
         }
     ],
     "priceMap": {
@@ -3978,6 +4035,7 @@
         "美团": "longcat-color.svg",
         "腾讯": "hunyuan-color.svg",
         "Thinking Machines": "default.svg",
-        "Agnes": "default.svg"
+        "Agnes": "default.svg",
+        "Amazon": "aws-color.svg"
     }
 }

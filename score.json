@@ -599,6 +599,7 @@
     {
       "name": "DeepSWE 1.1",
       "scores": {
+        "Ergo": 0.742,
         "Step 5": 0.748,
         "MAI Code 2": 0.732,
         "MAI Code 2 fLASH": 0.599,
@@ -742,6 +743,8 @@
     {
       "name": "FrontierSWE 2",
       "scores": {
+        "Ergo": 0.315,
+        "Grok 5": 0.719,
         "Kimi K3.2 Flash": 0.462,
         "DeepSeek V4.1 Flash 1214": 0.397,
         "MiniMax M4": 0.388,
@@ -906,6 +909,7 @@
       "name": "Program Bench",
       "info": "almost resolved",
       "scores": {
+        "Ergo": 0.235,
         "Kimi K3.2 Flash": 0.545,
         "DeepSeek V4.1 Flash 1214": 0.52,
         "GPT-6.2 Sol": 0.66,
@@ -953,6 +957,8 @@
     {
       "name": "Terminal-Bench Science 0.1",
       "scores": {
+        "Ergo": 0.213,
+        "Grok 5": 0.786,
         "Mistral 5 Flash": 0.23,
         "Gemini Helium": 0.61,
         "Kimi K3.2 Flash": 0.471,
@@ -1004,6 +1010,7 @@
     {
       "name": "Terminal-Bench 4.1",
       "scores": {
+        "Grok 5": 0.677,
         "Mistral 5 Flash": 0.44,
         "Gemini Helium": 0.6,
         "Muse Ember 1.1": 0.54,
@@ -1046,6 +1053,7 @@
     {
       "name": "Terminal-Bench 4",
       "scores": {
+        "Ergo": 0.462,
         "Ling-3.2-air": 0.27,
         "Qwen 4 Max": 0.485,
         "ERNIE 5.5 Flash Preview": 0.465,
@@ -1545,6 +1553,7 @@
     {
       "name": "HLE-Diamond",
       "scores": {
+        "Grok 5": 0.602,
         "Gemini Helium": 0.647,
         "Claude Opus 5.6": 0.76,
         "Claude Sonnet 5.6": 0.66,
@@ -2128,6 +2137,7 @@
     {
       "name": "Apex Agents 1.1(pass@1)",
       "scores": {
+        "Grok 5": 0.84,
         "Kimi K3.2 Flash": 0.762,
         "DeepSeek V4.1 Flash 1214": 0.74,
         "GPT-6.2 Sol": 0.666,
@@ -2489,6 +2499,25 @@
         "GPT-5.5": "GPT-5.6 Sol",
         "Claude Opus 4.8": "GPT-5.6 Sol",
         "Gemini 3.1 Pro": "GPT-5.6 Sol"
+      }
+    },
+    {
+      "name": "OfficeQA Pro v2",
+      "info": "enterprise documents QA",
+      "scores": {
+        "Grok 5": 0.789,
+        "ERNIE 5.5 Flash Preview": 0.679,
+        "Kimi K3.1 Pro": 0.644
+      }
+    },
+    {
+      "name": "ExploitBench",
+      "info": "max capability score",
+      "scores": {
+        "Kimi K3.1 Pro": 0.747,
+        "Step 5": 0.6524,
+        "MiMo V2.6 Pro": 0.479,
+        "MiMo V2.6 Flash": 0.253
       }
     }
   ],
@@ -9401,6 +9430,7 @@
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "Ling-3.2-air",
           "GLM 5.4",
@@ -10388,6 +10418,7 @@
           "Mistral 5 Nano",
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
+          "Ergo",
           "Step 5",
           "Ling-3.2-air",
           "GLM 5.4",
@@ -10516,6 +10547,7 @@
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "Ling-3.2-air",
           "GPT-6.2 Astra",
@@ -11272,6 +11304,7 @@
         "betterThanCurrentModels": [
           "Kimi K3.2 Flash",
           "GPT-6.3 Astra",
+          "Ergo",
           "Step 5",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
@@ -11389,6 +11422,7 @@
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -11495,6 +11529,7 @@
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "MiniMax M4",
+          "Ergo",
           "GPT-6.2 Sol",
           "Qwen 4 Max",
           "ERNIE 5.5 Flash Preview",
@@ -12011,6 +12046,7 @@
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -12110,6 +12146,7 @@
           "Agents' Last Exam(pass)": "Gemini 3.7 Flash"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "MAI Code 2",
           "Qwen 4 Max",
@@ -12205,6 +12242,7 @@
           "IFBench": "Qwen 3.8 Flash Next"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "Ling-3.2-air",
           "MAI Code 2",
@@ -12314,6 +12352,7 @@
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
           "MiniMax M4",
+          "Ergo",
           "GLM 5.4",
           "GPT-6.2 Sol",
           "Qwen 4 Max",
@@ -12407,6 +12446,7 @@
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -12595,6 +12635,7 @@
           "BabyVision": 0.763
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "MAI Code 2",
           "Qwen 4 Max",
@@ -12698,6 +12739,7 @@
           "DeepSeek V4.1 Flash 1214",
           "Muse Ember 1.1",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "Ling-3.2-air",
           "Gemini 4 Neon",
@@ -12790,6 +12832,7 @@
           "GDPval-AA 2": "Grok 4.6"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "MAI Code 2",
           "Qwen 4 Max",
@@ -12871,6 +12914,7 @@
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -12970,6 +13014,7 @@
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -13050,6 +13095,7 @@
           "OSWorld 2.0": "Muse Spark 1.3"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "MAI Code 2",
           "Qwen 4 Max",
@@ -13128,6 +13174,7 @@
           "CharXiv": "GLM 5.3 Flash"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "MAI Code 2",
           "Qwen 4 Max",
@@ -13209,6 +13256,7 @@
           "Terminal-Bench 3": "DeepSeek V4.1 Flash"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "MAI Code 2",
           "Qwen 4 Max",
@@ -13289,6 +13337,7 @@
           "Terminal-Bench 4": "Gemini 3.8 Flash"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "Ling-3.2-air",
           "MAI Code 2",
@@ -13370,6 +13419,7 @@
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
+          "Ergo",
           "Step 5",
           "GLM 5.4",
           "Gemini 4 Neon",
@@ -13553,6 +13603,7 @@
           "Tau 3 Banking": "Ling-3.1-flash"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "MAI Code 2",
           "Qwen 4 Max",
@@ -13758,9 +13809,11 @@
           "NL2Repo": 0.589
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -13863,9 +13916,11 @@
           "NL2Repo": "GLM 5.3"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -13949,6 +14004,7 @@
           "gdp.pdf": 0.148
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -13959,6 +14015,7 @@
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "GLM 5.4",
           "Gemini 4 Neon",
@@ -14050,6 +14107,7 @@
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
+          "Ergo",
           "Step 5",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
@@ -14129,6 +14187,7 @@
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
+          "Ergo",
           "Step 5",
           "Ling-3.2-air",
           "Gemini 4 Neon",
@@ -14208,6 +14267,7 @@
           "FrontierCode 1.1(E)": "GPT-6 Astra"
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Step 5",
           "Ling-3.2-air",
           "Qwen 4 Max",
@@ -14273,9 +14333,11 @@
           "HealthBench Professional": "Grok 4.7"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -14342,6 +14404,7 @@
           "DeepSeek V4.1 Flash 1214",
           "Muse Ember 1.1",
           "MiniMax M4",
+          "Ergo",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -14437,6 +14500,7 @@
           "NL2Repo Pro Bench": "MiniMax M4"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -14446,6 +14510,7 @@
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "GLM 5.4",
           "Gemini 4 Neon",
@@ -14513,13 +14578,15 @@
           "Agents' Last Exam(pass)": 0.276,
           "Cybergym": 0.951,
           "OSWorld-Verified": 0.808,
-          "ExploitGym": 0.06
+          "ExploitGym": 0.06,
+          "ExploitBench": 0.253
         },
         "betterThanCurrentModels": [
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
@@ -14595,6 +14662,7 @@
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "GPT-6.2 Sol",
           "MAI Code 2",
@@ -14633,6 +14701,141 @@
     },
     {
       "modelInfo": {
+        "brand": "Microsoft",
+        "model": "MAI Code 2",
+        "time": "2026/11/17",
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 1050000,
+        "inputPrice": "$1",
+        "inputCachedPrice": "$0.05",
+        "outputPrice": "$5",
+        "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
+        "currentBenchmarksScores": {
+          "DeepSWE 1.1": 0.732,
+          "FrontierCode 1.1": 0.52,
+          "Terminal-Bench 2.1": 0.846
+        },
+        "betterThanCurrentModels": [
+          "Ergo",
+          "Step 5",
+          "Qwen 4 Max",
+          "Hy 4",
+          "Kimi K3.1 Pro",
+          "MiniMax M3.1 Flash",
+          "DeepSeek V4.1 Flash 1017",
+          "Muse Wonder",
+          "Gemini 4 Argon",
+          "GPT-6.1 Sol",
+          "Claude Sonnet 5.5",
+          "Claude Opus 5.5",
+          "MiMo V2.6 Pro",
+          "DeepSeek V4.1 Flash",
+          "GPT-6 Astra",
+          "Muse Spark 1.3",
+          "Gemini 3.8 Flash",
+          "Claude Fable 5.1",
+          "Claude Opus 5"
+        ],
+        "rank": 37.84400745534713
+      },
+      "rank": 37.84400745534713
+    },
+    {
+      "modelInfo": {
+        "brand": "DeepSeek",
+        "model": "DeepSeek V4.1 Flash",
+        "time": "2026/09/10",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 1000000,
+        "generate": 384000,
+        "params": 552,
+        "active": 16,
+        "inputPrice": "￥1",
+        "inputCachedPrice": "￥0.02",
+        "outputPrice": "￥4",
+        "url": "https://www.deepseek.com/news/deepseek-v4-1-flash/",
+        "currentBenchmarksScores": {
+          "GPQA Diamond": 0.909,
+          "JobBench": 0.458,
+          "SEC-Bench Pro": 0.628,
+          "DeepSWE 1.1": 0.742,
+          "Program Bench": 0.203,
+          "Terminal-Bench 4": 0.312,
+          "Terminal-Bench 3": 0.3,
+          "Terminal-Bench 2.1": 0.906,
+          "GDPval-AA 2.1": 1600,
+          "Humanity's Last Exam(w/t)": 0.639,
+          "Humanity's Last Exam": 0.391,
+          "Agents' Last Exam(pass)": 0.318,
+          "Cybergym": 0.881,
+          "OSWorld 2.0": 0.543,
+          "BabyVision": 0.896,
+          "NL2Repo": 0.654
+        },
+        "currentBenchmarksFrom": {
+          "JobBench": "MiMo V2.6 Pro",
+          "SEC-Bench Pro": "MiMo V2.6 Pro",
+          "Program Bench": "DeepSeek V4.1 Flash 1017",
+          "GDPval-AA 2.1": "MiMo V2.6 Pro",
+          "Humanity's Last Exam": "DeepSeek V4.1 Flash 1017",
+          "Agents' Last Exam(pass)": "MiMo V2.6 Pro",
+          "Cybergym": "MiMo V2.6 Pro",
+          "OSWorld 2.0": "MiniMax M3.1 Flash"
+        },
+        "betterThanCurrentModels": [
+          "Kimi K3.2 Flash",
+          "DeepSeek V4.1 Flash 1214",
+          "GPT-6.3 Astra",
+          "MiniMax M4",
+          "Ergo",
+          "Step 5",
+          "Gemini 4 Neon",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
+          "Qwen 4 Max",
+          "ERNIE 5.5 Flash Preview",
+          "Claude Fable 5.2",
+          "Hy 4",
+          "Gemini 4 Carbon",
+          "GPT-6.1 Terra",
+          "Kimi K3.1 Pro",
+          "MiniMax M3.1 Flash",
+          "DeepSeek V4.1 Flash 1017",
+          "Muse Wonder",
+          "Claude Haiku 5.5",
+          "Ling-3.1-flash",
+          "Gemini 4 Argon",
+          "GPT-6.1 Sol",
+          "Claude Sonnet 5.5",
+          "Claude Opus 5.5",
+          "MiMo V2.6 Pro",
+          "Grok 4.7",
+          "GPT-6 Astra",
+          "Muse Spark 1.3",
+          "Qwen 3.8 Max 0902",
+          "Claude Fable 5.1",
+          "Claude Opus 5",
+          "GPT-5.6 Sol",
+          "Claude Fable 5",
+          "ERNIE 5.1"
+        ],
+        "rank": 37.92859064334853
+      },
+      "rank": 37.92859064334853
+    },
+    {
+      "modelInfo": {
         "brand": "蚂蚁",
         "model": "Ling-3.1-flash",
         "time": "2026/09/30",
@@ -14658,6 +14861,7 @@
           "Tau 3 Banking": 0.478
         },
         "betterThanCurrentModels": [
+          "Ergo",
           "Qwen 4 Max",
           "ERNIE 5.5 Flash Preview",
           "Hy 4",
@@ -14680,9 +14884,9 @@
           "Claude Opus 5",
           "Claude Fable 5"
         ],
-        "rank": 37.640617748242256
+        "rank": 38.269087438220325
       },
-      "rank": 37.640617748242256
+      "rank": 38.269087438220325
     },
     {
       "modelInfo": {
@@ -14714,13 +14918,15 @@
           "Agents' Last Exam(pass)": 0.316,
           "Cybergym": 0.94,
           "OSWorld-Verified": 0.82,
-          "ExploitGym": 0.178
+          "ExploitGym": 0.178,
+          "ExploitBench": 0.479
         },
         "betterThanCurrentModels": [
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
           "MiniMax M4",
+          "Ergo",
           "Step 5",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
@@ -14747,9 +14953,378 @@
           "GPT-5.6 Sol",
           "Claude Fable 5"
         ],
-        "rank": 37.721443361764116
+        "rank": 38.349913051742185
       },
-      "rank": 37.721443361764116
+      "rank": 38.349913051742185
+    },
+    {
+      "modelInfo": {
+        "brand": "xAI",
+        "model": "Grok 4.7",
+        "time": "2026/09/22",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 500000,
+        "generate": 500000,
+        "inputPrice": "$1.6",
+        "inputCachedPrice": "$0.4",
+        "outputPrice": "$4.8",
+        "url": "https://x.ai/news/grok-4-7",
+        "currentBenchmarksScores": {
+          "HealthBench Professional": 0.567,
+          "DeepSWE 1.1": 0.71,
+          "FrontierCode 2": 0.289,
+          "Terminal-Bench 4": 0.38
+        },
+        "betterThanCurrentModels": [
+          "Claude Opus 5.6",
+          "Gemini Helium",
+          "GPT-6.3 Astra",
+          "Ergo",
+          "Step 5",
+          "Gemini 4 Neon",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
+          "MAI Code 2",
+          "Qwen 4 Max",
+          "Gemini 4 Hydrogen",
+          "ERNIE 5.5 Flash Preview",
+          "Claude Fable 5.2",
+          "Hy 4",
+          "Gemini 4 Carbon",
+          "GPT-6.1 Terra",
+          "Kimi K3.1 Pro",
+          "MiniMax M3.1 Flash",
+          "DeepSeek V4.1 Flash 1017",
+          "Muse Wonder",
+          "Claude Haiku 5.5",
+          "Ling-3.1-flash",
+          "Gemini 4 Argon",
+          "GPT-6.1 Sol",
+          "Claude Sonnet 5.5",
+          "Claude Opus 5.5",
+          "GPT-6 Astra",
+          "Muse Spark 1.3",
+          "Claude Fable 5.1",
+          "GLM 5.3",
+          "Claude Opus 5",
+          "GPT-5.6 Sol",
+          "Claude Fable 5"
+        ],
+        "rank": 38.52756348154161
+      },
+      "rank": 38.52756348154161
+    },
+    {
+      "modelInfo": {
+        "brand": "MiniMax",
+        "model": "MiniMax M3.1 Flash",
+        "time": "2026/10/19",
+        "input": [
+          "text",
+          "image",
+          "video"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 512000,
+        "generate": 128000,
+        "inputPrice": "$0.15",
+        "inputCachedPrice": "￥0.015",
+        "outputPrice": "$0.6",
+        "url": "https://www.minimax.io/blog/minimax-m31f",
+        "currentBenchmarksScores": {
+          "AutomationBench 1.0.6 Pass": 0.628,
+          "DeepSWE 1.1": 0.737,
+          "Terminal-Bench Science 0.1": 0.033,
+          "Terminal-Bench 4": 0.381,
+          "Humanity's Last Exam": 0.434,
+          "Agents' Last Exam(pass)": 0.296,
+          "CharXiv": 0.825,
+          "Cybergym": 0.822,
+          "OSWorld 2.0": 0.617,
+          "BabyVision": 0.91,
+          "NL2Repo": 0.612
+        },
+        "currentBenchmarksFrom": {
+          "Terminal-Bench Science 0.1": "aa"
+        },
+        "betterThanCurrentModels": [
+          "Grok 5",
+          "Kimi K3.2 Flash",
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "Gemini Helium",
+          "Mistral 5 Flash",
+          "DeepSeek V4.1 Flash 1214",
+          "GPT-6.3 Astra",
+          "MiniMax M4",
+          "Ergo",
+          "Step 5",
+          "GLM 5.4",
+          "Gemini 4 Neon",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
+          "Qwen 4 Max",
+          "Gemini 4 Hydrogen",
+          "ERNIE 5.5 Flash Preview",
+          "Claude Fable 5.2",
+          "Hy 4",
+          "Gemini 4 Carbon",
+          "GPT-6.1 Terra",
+          "Kimi K3.1 Pro",
+          "DeepSeek V4.1 Flash 1017",
+          "Muse Wonder",
+          "Claude Haiku 5.5",
+          "Ling-3.1-flash",
+          "Gemini 4 Argon",
+          "GPT-6.1 Sol",
+          "Claude Sonnet 5.5",
+          "Claude Opus 5.5",
+          "GPT-6 Sol",
+          "GPT-6 Astra",
+          "Muse Spark 1.3",
+          "Claude Fable 5.1",
+          "Claude Opus 5",
+          "GPT-5.6 Sol",
+          "Claude Fable 5",
+          "Muse Spark"
+        ],
+        "rank": 38.56822322950307
+      },
+      "rank": 38.56822322950307
+    },
+    {
+      "modelInfo": {
+        "brand": "Amazon",
+        "model": "Ergo",
+        "time": "2026/12/01",
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 1000000,
+        "generate": 131072,
+        "params": 1100,
+        "active": 55,
+        "inputPrice": "$1",
+        "inputCachedPrice": "$0.03",
+        "outputPrice": "$3",
+        "url": "https://www.aboutamazon.com/amazon-ergo",
+        "currentBenchmarksScores": {
+          "DeepSWE 1.1": 0.742,
+          "FrontierSWE 2": 0.315,
+          "FrontierCode 2": 0.288,
+          "Program Bench": 0.235,
+          "Terminal-Bench Science 0.1": 0.213,
+          "Terminal-Bench 4": 0.462,
+          "gdp.pdf": 0.162
+        },
+        "currentBenchmarksFrom": {
+          "FrontierCode 2": "Mistral 5 Flash",
+          "gdp.pdf": "Mistral 5 Flash"
+        },
+        "betterThanCurrentModels": [
+          "Grok 5",
+          "Kimi K3.2 Flash",
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "Gemini Helium",
+          "Mistral 5 Flash",
+          "Mistral 5 Nano",
+          "DeepSeek V4.1 Flash 1214",
+          "GPT-6.3 Astra",
+          "Muse Ember 1.1",
+          "MiniMax M4",
+          "Step 5",
+          "GLM 5.4",
+          "Gemini 4 Neon",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
+          "Qwen 4 Max",
+          "Gemini 4 Hydrogen",
+          "ERNIE 5.5 Flash Preview",
+          "Claude Fable 5.2",
+          "Hy 4",
+          "Gemini 4 Carbon",
+          "GPT-6.1 Terra",
+          "Kimi K3.1 Pro",
+          "DeepSeek V4.1 Flash 1017",
+          "Muse Wonder",
+          "Gemini 4 Argon",
+          "GPT-6.1 Sol",
+          "Claude Sonnet 5.5",
+          "Claude Opus 5.5",
+          "GPT-6 Sol",
+          "GPT-6 Astra",
+          "Muse Spark 1.3",
+          "Qwen 3.8 Max 0902",
+          "Claude Fable 5.1",
+          "Claude Opus 5",
+          "GPT-5.6 Luna",
+          "Claude Fable 5",
+          "GPT-5.5"
+        ],
+        "rank": 42.350841989675004
+      },
+      "rank": 42.350841989675004
+    },
+    {
+      "modelInfo": {
+        "brand": "百度",
+        "model": "ERNIE 5.5 Flash Preview",
+        "time": "2026/11/11",
+        "input": [
+          "text"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 1000000,
+        "generate": 128000,
+        "params": 280,
+        "active": 14,
+        "inputPrice": "$0.28",
+        "inputCachedPrice": "$0.028",
+        "outputPrice": "$1.13",
+        "url": "https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/",
+        "currentBenchmarksScores": {
+          "AutomationBench 1.0.6 Pass": 0.618,
+          "DeepSWE 1.1": 0.712,
+          "Toolathlon-Verified": 0.75,
+          "Program Bench": 0.295,
+          "Terminal-Bench Science 0.1": 0.21,
+          "Terminal-Bench 4": 0.465,
+          "BrowseComp": 0.874,
+          "Humanity's Last Exam": 0.464,
+          "MCPAtlas": 0.846,
+          "Apex Agents 1.1(pass@1)": 0.642,
+          "MMLU Pro": 0.784,
+          "NL2Repo": 0.648,
+          "OfficeQA Pro v2": 0.679
+        },
+        "betterThanCurrentModels": [
+          "Grok 5",
+          "Kimi K3.2 Flash",
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "Gemini Helium",
+          "Mistral 5 Flash",
+          "DeepSeek V4.1 Flash 1214",
+          "GPT-6.3 Astra",
+          "MiniMax M4",
+          "Step 5",
+          "GLM 5.4",
+          "Gemini 4 Neon",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
+          "MAI Code 2",
+          "Qwen 4 Max",
+          "Gemini 4 Hydrogen",
+          "Claude Fable 5.2",
+          "Hy 4",
+          "Gemini 4 Carbon",
+          "GPT-6.1 Terra",
+          "Kimi K3.1 Pro",
+          "Muse Wonder",
+          "Gemini 4 Argon",
+          "GPT-6.1 Sol",
+          "Claude Sonnet 5.5",
+          "Claude Opus 5.5",
+          "GPT-6 Sol",
+          "GPT-6 Astra",
+          "Muse Spark 1.3",
+          "Claude Fable 5.1",
+          "Claude Opus 5",
+          "Muse Spark 1.1",
+          "Claude Fable 5",
+          "ERNIE 5.1",
+          "Kimi K2",
+          "Gemini 2.5 Flash",
+          "Claude Opus 4",
+          "Claude Sonnet 4",
+          "GPT-4.1"
+        ],
+        "rank": 42.61265464510468
+      },
+      "rank": 42.61265464510468
+    },
+    {
+      "modelInfo": {
+        "brand": "腾讯",
+        "model": "Hy 4",
+        "time": "2026/11/04",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 1000000,
+        "params": 770,
+        "active": 49,
+        "inputPrice": "$0.834",
+        "inputCachedPrice": "$0.042",
+        "outputPrice": "$2.501",
+        "url": "https://hy.tencent.ai/research/hy4",
+        "currentBenchmarksScores": {
+          "AutomationBench 1.0.6 Pass": 0.562,
+          "DeepSWE 1.1": 0.749,
+          "Program Bench": 0.3,
+          "Terminal-Bench Science 0.1": 0.198,
+          "Terminal-Bench 4": 0.444,
+          "Humanity's Last Exam(w/t)": 0.591,
+          "Agents' Last Exam(v1.1 pass)": 0.41,
+          "OSWorld 2.1": 0.789,
+          "MMMU Pro": 0.786,
+          "Apex Agents 1.1(pass@1)": 0.752
+        },
+        "betterThanCurrentModels": [
+          "Grok 5",
+          "Kimi K3.2 Flash",
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "Gemini Helium",
+          "Mistral 5 Flash",
+          "DeepSeek V4.1 Flash 1214",
+          "GPT-6.3 Astra",
+          "MiniMax M4",
+          "Step 5",
+          "GLM 5.4",
+          "Gemini 4 Neon",
+          "GPT-6.2 Astra",
+          "GPT-6.2 Sol",
+          "Qwen 4 Max",
+          "Gemini 4 Hydrogen",
+          "Claude Fable 5.2",
+          "Gemini 4 Carbon",
+          "GPT-6.1 Terra",
+          "Kimi K3.1 Pro",
+          "Muse Wonder",
+          "Gemini 4 Argon",
+          "GPT-6.1 Sol",
+          "Claude Sonnet 5.5",
+          "Claude Opus 5.5",
+          "GPT-6 Sol",
+          "GPT-6 Astra",
+          "Muse Spark 1.3",
+          "Claude Fable 5.1",
+          "Claude Opus 5",
+          "Seed 2.1 Pro",
+          "Claude Fable 5"
+        ],
+        "rank": 42.77282465079811
+      },
+      "rank": 42.77282465079811
     },
     {
       "modelInfo": {
@@ -14797,217 +15372,9 @@
           "Claude Fable 5",
           "GPT-5.5"
         ],
-        "rank": 37.721443361764116
+        "rank": 42.77282465079811
       },
-      "rank": 37.721443361764116
-    },
-    {
-      "modelInfo": {
-        "brand": "xAI",
-        "model": "Grok 4.7",
-        "time": "2026/09/22",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ],
-        "context": 500000,
-        "generate": 500000,
-        "inputPrice": "$1.6",
-        "inputCachedPrice": "$0.4",
-        "outputPrice": "$4.8",
-        "url": "https://x.ai/news/grok-4-7",
-        "currentBenchmarksScores": {
-          "HealthBench Professional": 0.567,
-          "DeepSWE 1.1": 0.71,
-          "FrontierCode 2": 0.289,
-          "Terminal-Bench 4": 0.38
-        },
-        "betterThanCurrentModels": [
-          "Claude Opus 5.6",
-          "Gemini Helium",
-          "GPT-6.3 Astra",
-          "Step 5",
-          "Gemini 4 Neon",
-          "GPT-6.2 Astra",
-          "GPT-6.2 Sol",
-          "MAI Code 2",
-          "Qwen 4 Max",
-          "Gemini 4 Hydrogen",
-          "ERNIE 5.5 Flash Preview",
-          "Claude Fable 5.2",
-          "Hy 4",
-          "Gemini 4 Carbon",
-          "GPT-6.1 Terra",
-          "Kimi K3.1 Pro",
-          "MiniMax M3.1 Flash",
-          "DeepSeek V4.1 Flash 1017",
-          "Muse Wonder",
-          "Claude Haiku 5.5",
-          "Ling-3.1-flash",
-          "Gemini 4 Argon",
-          "GPT-6.1 Sol",
-          "Claude Sonnet 5.5",
-          "Claude Opus 5.5",
-          "GPT-6 Astra",
-          "Muse Spark 1.3",
-          "Claude Fable 5.1",
-          "GLM 5.3",
-          "Claude Opus 5",
-          "GPT-5.6 Sol",
-          "Claude Fable 5"
-        ],
-        "rank": 37.77108875183504
-      },
-      "rank": 37.77108875183504
-    },
-    {
-      "modelInfo": {
-        "brand": "MiniMax",
-        "model": "MiniMax M3.1 Flash",
-        "time": "2026/10/19",
-        "input": [
-          "text",
-          "image",
-          "video"
-        ],
-        "output": [
-          "text"
-        ],
-        "context": 512000,
-        "generate": 128000,
-        "inputPrice": "$0.15",
-        "inputCachedPrice": "￥0.015",
-        "outputPrice": "$0.6",
-        "url": "https://www.minimax.io/blog/minimax-m31f",
-        "currentBenchmarksScores": {
-          "AutomationBench 1.0.6 Pass": 0.628,
-          "DeepSWE 1.1": 0.737,
-          "Terminal-Bench Science 0.1": 0.033,
-          "Terminal-Bench 4": 0.381,
-          "Humanity's Last Exam": 0.434,
-          "Agents' Last Exam(pass)": 0.296,
-          "CharXiv": 0.825,
-          "Cybergym": 0.822,
-          "OSWorld 2.0": 0.617,
-          "BabyVision": 0.91,
-          "NL2Repo": 0.612
-        },
-        "currentBenchmarksFrom": {
-          "Terminal-Bench Science 0.1": "aa"
-        },
-        "betterThanCurrentModels": [
-          "Kimi K3.2 Flash",
-          "Claude Opus 5.6",
-          "Claude Sonnet 5.6",
-          "Gemini Helium",
-          "Mistral 5 Flash",
-          "DeepSeek V4.1 Flash 1214",
-          "GPT-6.3 Astra",
-          "MiniMax M4",
-          "Step 5",
-          "GLM 5.4",
-          "Gemini 4 Neon",
-          "GPT-6.2 Astra",
-          "GPT-6.2 Sol",
-          "Qwen 4 Max",
-          "Gemini 4 Hydrogen",
-          "ERNIE 5.5 Flash Preview",
-          "Claude Fable 5.2",
-          "Hy 4",
-          "Gemini 4 Carbon",
-          "GPT-6.1 Terra",
-          "Kimi K3.1 Pro",
-          "DeepSeek V4.1 Flash 1017",
-          "Muse Wonder",
-          "Claude Haiku 5.5",
-          "Ling-3.1-flash",
-          "Gemini 4 Argon",
-          "GPT-6.1 Sol",
-          "Claude Sonnet 5.5",
-          "Claude Opus 5.5",
-          "GPT-6 Sol",
-          "GPT-6 Astra",
-          "Muse Spark 1.3",
-          "Claude Fable 5.1",
-          "Claude Opus 5",
-          "GPT-5.6 Sol",
-          "Claude Fable 5",
-          "Muse Spark"
-        ],
-        "rank": 37.811748499796494
-      },
-      "rank": 37.811748499796494
-    },
-    {
-      "modelInfo": {
-        "brand": "腾讯",
-        "model": "Hy 4",
-        "time": "2026/11/04",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ],
-        "context": 1000000,
-        "params": 770,
-        "active": 49,
-        "inputPrice": "$0.834",
-        "inputCachedPrice": "$0.042",
-        "outputPrice": "$2.501",
-        "url": "https://hy.tencent.ai/research/hy4",
-        "currentBenchmarksScores": {
-          "AutomationBench 1.0.6 Pass": 0.562,
-          "DeepSWE 1.1": 0.749,
-          "Program Bench": 0.3,
-          "Terminal-Bench Science 0.1": 0.198,
-          "Terminal-Bench 4": 0.444,
-          "Humanity's Last Exam(w/t)": 0.591,
-          "Agents' Last Exam(v1.1 pass)": 0.41,
-          "OSWorld 2.1": 0.789,
-          "MMMU Pro": 0.786,
-          "Apex Agents 1.1(pass@1)": 0.752
-        },
-        "betterThanCurrentModels": [
-          "Kimi K3.2 Flash",
-          "Claude Opus 5.6",
-          "Claude Sonnet 5.6",
-          "Gemini Helium",
-          "Mistral 5 Flash",
-          "DeepSeek V4.1 Flash 1214",
-          "GPT-6.3 Astra",
-          "MiniMax M4",
-          "Step 5",
-          "GLM 5.4",
-          "Gemini 4 Neon",
-          "GPT-6.2 Astra",
-          "GPT-6.2 Sol",
-          "Qwen 4 Max",
-          "Gemini 4 Hydrogen",
-          "Claude Fable 5.2",
-          "Gemini 4 Carbon",
-          "GPT-6.1 Terra",
-          "Kimi K3.1 Pro",
-          "Muse Wonder",
-          "Gemini 4 Argon",
-          "GPT-6.1 Sol",
-          "Claude Sonnet 5.5",
-          "Claude Opus 5.5",
-          "GPT-6 Sol",
-          "GPT-6 Astra",
-          "Muse Spark 1.3",
-          "Claude Fable 5.1",
-          "Claude Opus 5",
-          "Seed 2.1 Pro",
-          "Claude Fable 5"
-        ],
-        "rank": 41.26617287042723
-      },
-      "rank": 41.26617287042723
+      "rank": 42.77282465079811
     },
     {
       "modelInfo": {
@@ -15038,6 +15405,7 @@
           "Terminal-Bench 4.1": "aa"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -15069,9 +15437,9 @@
           "GPT-5.6 Sol",
           "Claude Fable 5"
         ],
-        "rank": 41.58940519365956
+        "rank": 43.060960244018446
       },
-      "rank": 41.58940519365956
+      "rank": 43.060960244018446
     },
     {
       "modelInfo": {
@@ -15098,9 +15466,11 @@
           "FrontierCode-AA 2": 0.251,
           "Terminal-Bench Science 0.1": 0.229,
           "Terminal-Bench 4.1": 0.444,
-          "ExploitGym": 0.1991
+          "ExploitGym": 0.1991,
+          "ExploitBench": 0.6524
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -15132,9 +15502,9 @@
           "Claude Opus 5",
           "GPT-5.6 Sol"
         ],
-        "rank": 41.602496102750465
+        "rank": 43.07405115310935
       },
-      "rank": 41.602496102750465
+      "rank": 43.07405115310935
     },
     {
       "modelInfo": {
@@ -15173,6 +15543,7 @@
           "gdp.pdf": "aa"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -15215,9 +15586,9 @@
           "GPT-5.2",
           "Gemini 3 Pro"
         ],
-        "rank": 41.76468073035725
+        "rank": 43.236235780716136
       },
-      "rank": 41.76468073035725
+      "rank": 43.236235780716136
     },
     {
       "modelInfo": {
@@ -15335,142 +15706,9 @@
           "Kimi K2.7 Code",
           "Claude Fable 5"
         ],
-        "rank": 41.996232535326776
+        "rank": 43.46778758568566
       },
-      "rank": 41.996232535326776
-    },
-    {
-      "modelInfo": {
-        "brand": "Microsoft",
-        "model": "MAI Code 2",
-        "time": "2026/11/17",
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ],
-        "context": 1050000,
-        "inputPrice": "$1",
-        "inputCachedPrice": "$0.05",
-        "outputPrice": "$5",
-        "url": "https://microsoft.ai/news/introducing-mai-code-2-and-mai-code-2-flash/",
-        "currentBenchmarksScores": {
-          "DeepSWE 1.1": 0.732,
-          "FrontierCode 1.1": 0.52,
-          "Terminal-Bench 2.1": 0.846
-        },
-        "betterThanCurrentModels": [
-          "Step 5",
-          "Qwen 4 Max",
-          "Hy 4",
-          "Kimi K3.1 Pro",
-          "MiniMax M3.1 Flash",
-          "DeepSeek V4.1 Flash 1017",
-          "Muse Wonder",
-          "Gemini 4 Argon",
-          "GPT-6.1 Sol",
-          "Claude Sonnet 5.5",
-          "Claude Opus 5.5",
-          "MiMo V2.6 Pro",
-          "DeepSeek V4.1 Flash",
-          "GPT-6 Astra",
-          "Muse Spark 1.3",
-          "Gemini 3.8 Flash",
-          "Claude Fable 5.1",
-          "Claude Opus 5"
-        ],
-        "rank": 42.18130716219245
-      },
-      "rank": 42.18130716219245
-    },
-    {
-      "modelInfo": {
-        "brand": "DeepSeek",
-        "model": "DeepSeek V4.1 Flash",
-        "time": "2026/09/10",
-        "input": [
-          "text",
-          "image"
-        ],
-        "output": [
-          "text"
-        ],
-        "context": 1000000,
-        "generate": 384000,
-        "params": 552,
-        "active": 16,
-        "inputPrice": "￥1",
-        "inputCachedPrice": "￥0.02",
-        "outputPrice": "￥4",
-        "url": "https://www.deepseek.com/news/deepseek-v4-1-flash/",
-        "currentBenchmarksScores": {
-          "GPQA Diamond": 0.909,
-          "JobBench": 0.458,
-          "SEC-Bench Pro": 0.628,
-          "DeepSWE 1.1": 0.742,
-          "Program Bench": 0.203,
-          "Terminal-Bench 4": 0.312,
-          "Terminal-Bench 3": 0.3,
-          "Terminal-Bench 2.1": 0.906,
-          "GDPval-AA 2.1": 1600,
-          "Humanity's Last Exam(w/t)": 0.639,
-          "Humanity's Last Exam": 0.391,
-          "Agents' Last Exam(pass)": 0.318,
-          "Cybergym": 0.881,
-          "OSWorld 2.0": 0.543,
-          "BabyVision": 0.896,
-          "NL2Repo": 0.654
-        },
-        "currentBenchmarksFrom": {
-          "JobBench": "MiMo V2.6 Pro",
-          "SEC-Bench Pro": "MiMo V2.6 Pro",
-          "Program Bench": "DeepSeek V4.1 Flash 1017",
-          "GDPval-AA 2.1": "MiMo V2.6 Pro",
-          "Humanity's Last Exam": "DeepSeek V4.1 Flash 1017",
-          "Agents' Last Exam(pass)": "MiMo V2.6 Pro",
-          "Cybergym": "MiMo V2.6 Pro",
-          "OSWorld 2.0": "MiniMax M3.1 Flash"
-        },
-        "betterThanCurrentModels": [
-          "Kimi K3.2 Flash",
-          "DeepSeek V4.1 Flash 1214",
-          "GPT-6.3 Astra",
-          "MiniMax M4",
-          "Step 5",
-          "Gemini 4 Neon",
-          "GPT-6.2 Astra",
-          "GPT-6.2 Sol",
-          "Qwen 4 Max",
-          "ERNIE 5.5 Flash Preview",
-          "Claude Fable 5.2",
-          "Hy 4",
-          "Gemini 4 Carbon",
-          "GPT-6.1 Terra",
-          "Kimi K3.1 Pro",
-          "MiniMax M3.1 Flash",
-          "DeepSeek V4.1 Flash 1017",
-          "Muse Wonder",
-          "Claude Haiku 5.5",
-          "Ling-3.1-flash",
-          "Gemini 4 Argon",
-          "GPT-6.1 Sol",
-          "Claude Sonnet 5.5",
-          "Claude Opus 5.5",
-          "MiMo V2.6 Pro",
-          "Grok 4.7",
-          "GPT-6 Astra",
-          "Muse Spark 1.3",
-          "Qwen 3.8 Max 0902",
-          "Claude Fable 5.1",
-          "Claude Opus 5",
-          "GPT-5.6 Sol",
-          "Claude Fable 5",
-          "ERNIE 5.1"
-        ],
-        "rank": 42.26589035019384
-      },
-      "rank": 42.26589035019384
+      "rank": 43.46778758568566
     },
     {
       "modelInfo": {
@@ -15534,9 +15772,9 @@
           "GPT-5.6 Sol",
           "Claude Fable 5"
         ],
-        "rank": 42.81493385518807
+        "rank": 43.890702141062306
       },
-      "rank": 42.81493385518807
+      "rank": 43.890702141062306
     },
     {
       "modelInfo": {
@@ -15603,6 +15841,7 @@
           "BabyVision": "Kimi K3"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -15611,6 +15850,7 @@
           "GPT-6.3 Astra",
           "Muse Ember 1.1",
           "MiniMax M4",
+          "Ergo",
           "Gemini 4 Neon",
           "GPT-6.2 Astra",
           "GPT-6.2 Sol",
@@ -15638,87 +15878,9 @@
           "Claude Opus 5",
           "Claude Fable 5"
         ],
-        "rank": 42.94874444046298
+        "rank": 44.024512726337214
       },
-      "rank": 42.94874444046298
-    },
-    {
-      "modelInfo": {
-        "brand": "百度",
-        "model": "ERNIE 5.5 Flash Preview",
-        "time": "2026/11/11",
-        "input": [
-          "text"
-        ],
-        "output": [
-          "text"
-        ],
-        "context": 1000000,
-        "generate": 128000,
-        "params": 280,
-        "active": 14,
-        "inputPrice": "$0.28",
-        "inputCachedPrice": "$0.028",
-        "outputPrice": "$1.13",
-        "url": "https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/",
-        "currentBenchmarksScores": {
-          "AutomationBench 1.0.6 Pass": 0.618,
-          "DeepSWE 1.1": 0.712,
-          "Toolathlon-Verified": 0.75,
-          "Program Bench": 0.295,
-          "Terminal-Bench Science 0.1": 0.21,
-          "Terminal-Bench 4": 0.465,
-          "BrowseComp": 0.874,
-          "Humanity's Last Exam": 0.464,
-          "MCPAtlas": 0.846,
-          "Apex Agents 1.1(pass@1)": 0.642,
-          "MMLU Pro": 0.784,
-          "NL2Repo": 0.648
-        },
-        "betterThanCurrentModels": [
-          "Kimi K3.2 Flash",
-          "Claude Opus 5.6",
-          "Claude Sonnet 5.6",
-          "Gemini Helium",
-          "Mistral 5 Flash",
-          "DeepSeek V4.1 Flash 1214",
-          "GPT-6.3 Astra",
-          "MiniMax M4",
-          "Step 5",
-          "GLM 5.4",
-          "Gemini 4 Neon",
-          "GPT-6.2 Astra",
-          "GPT-6.2 Sol",
-          "MAI Code 2",
-          "Qwen 4 Max",
-          "Gemini 4 Hydrogen",
-          "Claude Fable 5.2",
-          "Hy 4",
-          "Gemini 4 Carbon",
-          "GPT-6.1 Terra",
-          "Kimi K3.1 Pro",
-          "Muse Wonder",
-          "Gemini 4 Argon",
-          "GPT-6.1 Sol",
-          "Claude Sonnet 5.5",
-          "Claude Opus 5.5",
-          "GPT-6 Sol",
-          "GPT-6 Astra",
-          "Muse Spark 1.3",
-          "Claude Fable 5.1",
-          "Claude Opus 5",
-          "Muse Spark 1.1",
-          "Claude Fable 5",
-          "ERNIE 5.1",
-          "Kimi K2",
-          "Gemini 2.5 Flash",
-          "Claude Opus 4",
-          "Claude Sonnet 4",
-          "GPT-4.1"
-        ],
-        "rank": 43.22002160305825
-      },
-      "rank": 43.22002160305825
+      "rank": 44.024512726337214
     },
     {
       "modelInfo": {
@@ -15756,6 +15918,7 @@
           "ExploitGym": "Step 5"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -15791,9 +15954,9 @@
           "Claude Fable 5.1",
           "Claude Fable 5"
         ],
-        "rank": 43.848593031629676
+        "rank": 44.48412871249167
       },
-      "rank": 43.848593031629676
+      "rank": 44.48412871249167
     },
     {
       "modelInfo": {
@@ -15865,6 +16028,7 @@
           "BabyVision": "Kimi K3"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -15895,9 +16059,9 @@
           "Claude Fable 5.1",
           "Claude Opus 5"
         ],
-        "rank": 44.08754942841641
+        "rank": 44.7230851092784
       },
-      "rank": 44.08754942841641
+      "rank": 44.7230851092784
     },
     {
       "modelInfo": {
@@ -15938,9 +16102,9 @@
           "Claude Fable 5.1",
           "Claude Opus 5"
         ],
-        "rank": 44.2352374171374
+        "rank": 44.87077309799939
       },
-      "rank": 44.2352374171374
+      "rank": 44.87077309799939
     },
     {
       "modelInfo": {
@@ -15995,6 +16159,7 @@
           "gdp.pdf": "Kimi K3.1 Pro"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -16025,9 +16190,9 @@
           "Claude Fable 5.1",
           "Claude Opus 5"
         ],
-        "rank": 44.27767773543979
+        "rank": 44.91321341630178
       },
-      "rank": 44.27767773543979
+      "rank": 44.91321341630178
     },
     {
       "modelInfo": {
@@ -16062,6 +16227,7 @@
           "Apex Agents 1.1(pass@1)": 0.721
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "DeepSeek V4.1 Flash 1214",
           "GPT-6.3 Astra",
@@ -16084,9 +16250,9 @@
           "Claude Fable 5.1",
           "Claude Opus 5"
         ],
-        "rank": 44.626127828564655
+        "rank": 45.26166350942665
       },
-      "rank": 44.626127828564655
+      "rank": 45.26166350942665
     },
     {
       "modelInfo": {
@@ -16147,6 +16313,7 @@
           "NL2Repo": "Qwen 3.8 Max 0902"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -16174,9 +16341,9 @@
           "GPT-6 Astra",
           "Claude Fable 5.1"
         ],
-        "rank": 44.87908151863175
+        "rank": 45.51461719949374
       },
-      "rank": 44.87908151863175
+      "rank": 45.51461719949374
     },
     {
       "modelInfo": {
@@ -16206,6 +16373,7 @@
           "gdp.pdf": 0.274
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -16229,9 +16397,9 @@
           "GPT-6 Astra",
           "Claude Fable 5.1"
         ],
-        "rank": 45.27187431142454
+        "rank": 45.90740999228653
       },
-      "rank": 45.27187431142454
+      "rank": 45.90740999228653
     },
     {
       "modelInfo": {
@@ -16272,7 +16440,9 @@
           "ExploitGym": 0.207,
           "BabyVision": 0.957,
           "NL2Repo Pro Bench": 0.403,
-          "gdp.pdf": 0.346
+          "gdp.pdf": 0.346,
+          "OfficeQA Pro v2": 0.644,
+          "ExploitBench": 0.747
         },
         "currentBenchmarksFrom": {
           "AutomationBench 1.0.6 Pass": "Hy 4",
@@ -16283,6 +16453,7 @@
           "NL2Repo Pro Bench": "MiniMax M4"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -16304,9 +16475,9 @@
           "Claude Opus 5.5",
           "Claude Fable 5.1"
         ],
-        "rank": 45.65671153818998
+        "rank": 46.29224721905197
       },
-      "rank": 45.65671153818998
+      "rank": 46.29224721905197
     },
     {
       "modelInfo": {
@@ -16355,6 +16526,7 @@
           "MMMU Pro": "Kimi K3.2 Flash"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -16389,9 +16561,9 @@
           "Gemini 3.1 Pro",
           "Gemini 3 Pro"
         ],
-        "rank": 46.033892265307486
+        "rank": 46.66942794616948
       },
-      "rank": 46.033892265307486
+      "rank": 46.66942794616948
     },
     {
       "modelInfo": {
@@ -16444,9 +16616,9 @@
           "GPT-6 Astra",
           "Claude Fable 5.1"
         ],
-        "rank": 46.435407416822635
+        "rank": 47.070943097684626
       },
-      "rank": 46.435407416822635
+      "rank": 47.070943097684626
     },
     {
       "modelInfo": {
@@ -16495,6 +16667,7 @@
           "Apex Agents 1.1(pass@1)": "Kimi K3.2 Flash"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Kimi K3.2 Flash",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
@@ -16519,9 +16692,9 @@
           "GPT-5.5",
           "Gemini 3.1 Pro"
         ],
-        "rank": 46.64201579307528
+        "rank": 47.27755147393727
       },
-      "rank": 46.64201579307528
+      "rank": 47.27755147393727
     },
     {
       "modelInfo": {
@@ -16558,6 +16731,7 @@
           "Apex Agents 1.1(pass@1)": 0.762
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
@@ -16576,9 +16750,9 @@
           "GPT-6 Astra",
           "Claude Fable 5.1"
         ],
-        "rank": 46.78187093704322
+        "rank": 47.417406617905215
       },
-      "rank": 46.78187093704322
+      "rank": 47.417406617905215
     },
     {
       "modelInfo": {
@@ -16634,6 +16808,7 @@
           "BabyVision": "Kimi K3.1 Pro"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
@@ -16650,9 +16825,9 @@
           "Claude Opus 5.5",
           "GPT-6 Astra"
         ],
-        "rank": 47.01769504787464
+        "rank": 47.65323072873663
       },
-      "rank": 47.01769504787464
+      "rank": 47.65323072873663
     },
     {
       "modelInfo": {
@@ -16699,6 +16874,7 @@
           "Agents' Last Exam(v1.1 pass)": "official"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
@@ -16715,9 +16891,9 @@
           "Claude Opus 5.5",
           "GPT-6 Astra"
         ],
-        "rank": 47.34168986302502
+        "rank": 47.97722554388701
       },
-      "rank": 47.34168986302502
+      "rank": 47.97722554388701
     },
     {
       "modelInfo": {
@@ -16759,6 +16935,7 @@
           "OSWorld 2.1": "Gemini 4 Carbon"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
@@ -16776,9 +16953,9 @@
           "Claude Opus 5.5",
           "GPT-6 Astra"
         ],
-        "rank": 47.58847435094362
+        "rank": 48.22401003180561
       },
-      "rank": 47.58847435094362
+      "rank": 48.22401003180561
     },
     {
       "modelInfo": {
@@ -16814,6 +16991,7 @@
           "SWE-SWEEP": "Gemini Helium"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
@@ -16829,9 +17007,9 @@
           "GPT-6 Astra",
           "Claude Fable 5.1"
         ],
-        "rank": 47.84897991247273
+        "rank": 48.48451559333472
       },
-      "rank": 47.84897991247273
+      "rank": 48.48451559333472
     },
     {
       "modelInfo": {
@@ -16884,6 +17062,7 @@
           "Apex Agents 1.1(pass@1)": "Hy 4"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
@@ -16898,9 +17077,9 @@
           "Claude Opus 5.5",
           "GPT-6 Astra"
         ],
-        "rank": 47.91360220347638
+        "rank": 48.54913788433837
       },
-      "rank": 47.91360220347638
+      "rank": 48.54913788433837
     },
     {
       "modelInfo": {
@@ -16942,6 +17121,7 @@
           "Agents' Last Exam(v1.1 score)": "Gemini 4 Hydrogen"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
@@ -16954,9 +17134,9 @@
           "Claude Opus 5.5",
           "GPT-6 Astra"
         ],
-        "rank": 48.17802151840526
+        "rank": 48.81355719926725
       },
-      "rank": 48.17802151840526
+      "rank": 48.81355719926725
     },
     {
       "modelInfo": {
@@ -16994,6 +17174,7 @@
           "Terminal-Bench 4.1": "Claude Opus 5.6"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "GPT-6.3 Astra",
@@ -17004,9 +17185,9 @@
           "Gemini 4 Carbon",
           "GPT-6 Astra"
         ],
-        "rank": 48.658548711355564
+        "rank": 49.294084392217556
       },
-      "rank": 48.658548711355564
+      "rank": 49.294084392217556
     },
     {
       "modelInfo": {
@@ -17068,6 +17249,7 @@
           "gdp.pdf": "GPT-6.1 Sol"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "GPT-6.3 Astra",
@@ -17079,9 +17261,9 @@
           "Kimi K3.1 Pro",
           "Claude Opus 5.5"
         ],
-        "rank": 48.77658149824081
+        "rank": 49.4121171791028
       },
-      "rank": 48.77658149824081
+      "rank": 49.4121171791028
     },
     {
       "modelInfo": {
@@ -17142,6 +17324,7 @@
           "gdp.pdf": "aa"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "GPT-6.3 Astra",
@@ -17152,9 +17335,9 @@
           "Ling-3.1-flash",
           "Claude Opus 5.5"
         ],
-        "rank": 48.920206467560206
+        "rank": 49.5557421484222
       },
-      "rank": 48.920206467560206
+      "rank": 49.5557421484222
     },
     {
       "modelInfo": {
@@ -17242,6 +17425,7 @@
           "gdp.pdf": "aa"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "Gemini Helium",
@@ -17251,9 +17435,9 @@
           "Claude Fable 5.2",
           "Gemini 4 Carbon"
         ],
-        "rank": 49.138272244516585
+        "rank": 49.77380792537858
       },
-      "rank": 49.138272244516585
+      "rank": 49.77380792537858
     },
     {
       "modelInfo": {
@@ -17289,6 +17473,7 @@
           "ExploitGym": 0.548
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "Claude Sonnet 5.6",
           "GPT-6.3 Astra",
@@ -17296,9 +17481,46 @@
           "GPT-6.2 Astra",
           "Claude Fable 5.2"
         ],
-        "rank": 49.533285013495195
+        "rank": 50.16882069435719
       },
-      "rank": 49.533285013495195
+      "rank": 50.16882069435719
+    },
+    {
+      "modelInfo": {
+        "brand": "xAI",
+        "model": "Grok 5",
+        "time": "2026/12/31",
+        "input": [
+          "text",
+          "image"
+        ],
+        "output": [
+          "text"
+        ],
+        "context": 576000,
+        "params": 1800,
+        "inputPrice": "$2",
+        "inputCachedPrice": "$0.2",
+        "outputPrice": "$6",
+        "url": "https://spacexsi.com/news/grok-5",
+        "currentBenchmarksScores": {
+          "FrontierSWE 2": 0.719,
+          "Terminal-Bench Science 0.1": 0.786,
+          "Terminal-Bench 4.1": 0.677,
+          "HLE-Diamond": 0.602,
+          "Apex Agents 1.1(pass@1)": 0.84,
+          "OfficeQA Pro v2": 0.789
+        },
+        "betterThanCurrentModels": [
+          "Claude Opus 5.6",
+          "Claude Sonnet 5.6",
+          "GPT-6.3 Astra",
+          "Gemini 4 Neon",
+          "Claude Fable 5.2"
+        ],
+        "rank": 50.59474662028311
+      },
+      "rank": 50.59474662028311
     },
     {
       "modelInfo": {
@@ -17336,9 +17558,9 @@
           "GPT-6.2 Astra",
           "Claude Fable 5.2"
         ],
-        "rank": 49.84501340855692
+        "rank": 50.69404634498217
       },
-      "rank": 49.84501340855692
+      "rank": 50.69404634498217
     },
     {
       "modelInfo": {
@@ -17384,9 +17606,9 @@
           "GPT-6.2 Astra",
           "Claude Fable 5.2"
         ],
-        "rank": 50.34531643885995
+        "rank": 51.1943493752852
       },
-      "rank": 50.34531643885995
+      "rank": 51.1943493752852
     },
     {
       "modelInfo": {
@@ -17424,13 +17646,14 @@
           "Terminal-Bench 4.1": "GPT-6.3 Astra"
         },
         "betterThanCurrentModels": [
+          "Grok 5",
           "Claude Opus 5.6",
           "GPT-6.3 Astra",
           "Claude Fable 5.2"
         ],
-        "rank": 50.53053135329547
+        "rank": 51.37956428972072
       },
-      "rank": 50.53053135329547
+      "rank": 51.37956428972072
     },
     {
       "modelInfo": {
@@ -17474,9 +17697,9 @@
           "Gemini 4 Neon",
           "Claude Fable 5.2"
         ],
-        "rank": 50.62039864160153
+        "rank": 51.46943157802678
       },
-      "rank": 50.62039864160153
+      "rank": 51.46943157802678
     },
     {
       "modelInfo": {
@@ -17521,9 +17744,9 @@
         "betterThanCurrentModels": [
           "Claude Opus 5.6"
         ],
-        "rank": 50.732225798425894
+        "rank": 51.58125873485114
       },
-      "rank": 50.732225798425894
+      "rank": 51.58125873485114
     },
     {
       "modelInfo": {
@@ -17556,9 +17779,9 @@
           "HLE-Diamond": "aa"
         },
         "betterThanCurrentModels": [],
-        "rank": 51.04364709032138
+        "rank": 51.892680026746625
       },
-      "rank": 51.04364709032138
+      "rank": 51.892680026746625
     }
   ],
   "priceMap": {
@@ -17589,7 +17812,8 @@
     "美团": "longcat-color.svg",
     "腾讯": "hunyuan-color.svg",
     "Thinking Machines": "default.svg",
-    "Agnes": "default.svg"
+    "Agnes": "default.svg",
+    "Amazon": "aws-color.svg"
   },
-  "updatedAt": "2026-12-26T12:22:45.246Z"
+  "updatedAt": "2027-01-01T09:08:16.591Z"
 }
