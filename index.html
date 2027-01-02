@@ -433,6 +433,14 @@
       background: #ff9631;
     }
 
+    .ladder-date {
+      display: block;
+      color: #999;
+      font-size: 12px;
+      font-weight: 300;
+      font-variant-numeric: tabular-nums;
+    }
+
     /* 左右滚动按钮：固定在视口两侧垂直居中，仅当前表格可横向滚动且未滚到边缘时显示 */
     .scroll-nav {
       position: fixed;
@@ -1641,7 +1649,16 @@ const getPriceScore = (model) => {
             if (recentModels.has(model.model)) button.classList.add('ladder-model--recent');
             button.textContent = model.model;
             button.addEventListener('click', () => openModal(model.model));
-            wrap.append(button);
+            const item = document.createElement('div');
+            item.append(button);
+            if (model.time) {
+              const date = document.createElement('span');
+              date.className = 'ladder-date';
+              // data.json 中为 YYYY/MM/DD，天梯显示 YY/MM/DD
+              date.textContent = model.time.slice(2);
+              item.append(date);
+            }
+            wrap.append(item);
           });
           cell.append(wrap);
           row.append(cell);
